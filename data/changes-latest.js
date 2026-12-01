@@ -1,31 +1,73 @@
 window.HK_ETF_CHANGES = {
   "schemaVersion": "catalog-change-radar-v1",
-  "generatedAt": "2026-11-27T22:32:39.354Z",
-  "previousCollectedAt": "2026-11-26T22:53:25.606Z",
-  "currentCollectedAt": "2026-11-27T22:32:37.631Z",
+  "generatedAt": "2026-12-01T04:30:24.879Z",
+  "previousCollectedAt": "2026-11-27T22:32:37.631Z",
+  "currentCollectedAt": "2026-12-01T04:30:23.272Z",
   "previousRecordCount": 48,
   "currentRecordCount": 48,
   "latestSummary": {
-    "total": 0,
+    "total": 2,
     "new": 0,
     "removed": 0,
     "fee": 0,
     "benchmark": 0,
     "status": 0,
-    "scale": 0,
+    "scale": 2,
     "metadata": 0
   },
   "historySummary": {
-    "total": 53,
+    "total": 55,
     "new": 38,
     "removed": 1,
     "fee": 0,
     "benchmark": 0,
     "status": 0,
-    "scale": 14,
+    "scale": 16,
     "metadata": 0
   },
   "events": [
+    {
+      "id": "7e18f1e6a55cf094",
+      "type": "aum_jump",
+      "category": "scale",
+      "severity": "watch",
+      "detectedAt": "2026-12-01T04:30:23.272Z",
+      "stockCode": "2815",
+      "name": "Global X China Little Giant ETF",
+      "issuer": "Global X Hong Kong",
+      "summary": "基金规模较上一版本增加 24.4%",
+      "before": {
+        "value": 21782489.65,
+        "currency": "HKD"
+      },
+      "after": {
+        "value": 27098171.2,
+        "currency": "HKD",
+        "changePct": 24.4
+      },
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-little-giant-etf/"
+    },
+    {
+      "id": "e2d24c37bb2734d7",
+      "type": "aum_jump",
+      "category": "scale",
+      "severity": "watch",
+      "detectedAt": "2026-12-01T04:30:23.272Z",
+      "stockCode": "3191",
+      "name": "Global X China Semiconductor ETF",
+      "issuer": "Global X Hong Kong",
+      "summary": "基金规模较上一版本增加 22.8%",
+      "before": {
+        "value": 2222866783.44,
+        "currency": "HKD"
+      },
+      "after": {
+        "value": 2730544507.56,
+        "currency": "HKD",
+        "changePct": 22.84
+      },
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-china-semiconductor-etf/"
+    },
     {
       "id": "4f713c678b231239",
       "type": "aum_jump",
