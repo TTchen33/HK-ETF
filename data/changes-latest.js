@@ -1,31 +1,52 @@
 window.HK_ETF_CHANGES = {
   "schemaVersion": "catalog-change-radar-v1",
-  "generatedAt": "2026-12-02T12:18:56.367Z",
-  "previousCollectedAt": "2026-12-01T04:30:23.272Z",
-  "currentCollectedAt": "2026-12-02T12:18:54.924Z",
+  "generatedAt": "2026-12-03T16:22:46.363Z",
+  "previousCollectedAt": "2026-12-02T12:18:54.924Z",
+  "currentCollectedAt": "2026-12-03T16:22:44.633Z",
   "previousRecordCount": 48,
   "currentRecordCount": 48,
   "latestSummary": {
-    "total": 0,
+    "total": 1,
     "new": 0,
     "removed": 0,
     "fee": 0,
     "benchmark": 0,
     "status": 0,
-    "scale": 0,
+    "scale": 1,
     "metadata": 0
   },
   "historySummary": {
-    "total": 55,
+    "total": 56,
     "new": 38,
     "removed": 1,
     "fee": 0,
     "benchmark": 0,
     "status": 0,
-    "scale": 16,
+    "scale": 17,
     "metadata": 0
   },
   "events": [
+    {
+      "id": "039f3118859fce72",
+      "type": "aum_jump",
+      "category": "scale",
+      "severity": "high",
+      "detectedAt": "2026-12-03T16:22:44.633Z",
+      "stockCode": "3119",
+      "name": "Global X Asia Semiconductor ETF",
+      "issuer": "Global X Hong Kong",
+      "summary": "基金规模较上一版本增加 50.3%",
+      "before": {
+        "value": 1189707637.37,
+        "currency": "HKD"
+      },
+      "after": {
+        "value": 1787953683.26,
+        "currency": "HKD",
+        "changePct": 50.29
+      },
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/asia-semiconductor-etf/"
+    },
     {
       "id": "7e18f1e6a55cf094",
       "type": "aum_jump",
