@@ -1,11 +1,11 @@
 {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-08T12:14:03.591487+00:00",
+  "fetchedAt": "2026-12-08T12:33:25.237608+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
-  "recordsFresh": 10,
+  "recordsFresh": 11,
   "records": [
     {
       "stockCode": "03488",
@@ -3454,27 +3454,17 @@
       "status": "ok",
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
-      "lastPrice": 119.05,
-      "previousClose": 123.25,
-      "change": -4.2,
-      "changePct": -3.4077,
+      "lastPrice": 120.95,
+      "previousClose": 120.25,
+      "change": 0.7,
+      "changePct": 0.5821,
       "open": 123.4,
       "high": 123.4,
-      "low": 119.05,
+      "low": 120.85,
       "volume": 0,
       "turnoverEstimate": 0,
       "asOf": "2026-12-03T14:50:00+08:00",
       "candles": [
-        {
-          "date": "2026-09-02",
-          "open": 132.1,
-          "high": 132.1,
-          "low": 132.1,
-          "close": 132.1,
-          "volume": 0,
-          "ma5": null,
-          "ma20": null
-        },
         {
           "date": "2026-09-03",
           "open": 132.1,
@@ -3512,7 +3502,7 @@
           "low": 135.3,
           "close": 135.3,
           "volume": 2050,
-          "ma5": 133.8,
+          "ma5": null,
           "ma20": null
         },
         {
@@ -3663,7 +3653,7 @@
           "close": 139.05,
           "volume": 0,
           "ma5": 139.71,
-          "ma20": 136.0125
+          "ma20": null
         },
         {
           "date": "2026-09-30",
@@ -4124,6 +4114,16 @@
           "volume": 0,
           "ma5": 121.93,
           "ma20": 122.77
+        },
+        {
+          "date": "2026-12-07",
+          "open": 119.3,
+          "high": 119.3,
+          "low": 119.3,
+          "close": 119.3,
+          "volume": 0,
+          "ma5": 121.44,
+          "ma20": 122.5275
         }
       ],
       "flowProxy": {
@@ -4133,9 +4133,7 @@
         "netTurnover": 0,
         "buyRatio": null,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
-      },
-      "stale": true,
-      "refreshError": "No daily price history returned"
+      }
     },
     {
       "stockCode": "3059",
@@ -7944,7 +7942,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 7.83164
+          "close": 7.8317
         }
       ]
     },
