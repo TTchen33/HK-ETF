@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-04T21:50:40.442Z",
+  "collectedAt": "2026-12-08T03:23:15.503Z",
   "source": "Global X Hong Kong public product pages",
   "collectionMode": "public sitemap discovery",
   "records": [
@@ -16,8 +16,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion.",
         "listingDate": "2022-03-21",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -28,21 +28,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 15.66,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 15.29,
         "navCurrency": "USD",
-        "totalNav": 61348581.11,
+        "totalNav": 59891662.69,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 500000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/ai-and-innovative-technology-active-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3006e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3006e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -63,8 +63,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Monthly at the Manager’s discretion (Dividend rate is not guaranteed, distributions may be made out of capital #) *",
         "listingDate": "2022-07-27",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -75,21 +75,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 12.03,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 11.83,
         "navCurrency": "USD",
-        "totalNav": 65936730.5,
+        "totalNav": 64895042.5,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 700000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/asia-pacific-high-dividend-yield-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3116e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3116e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -110,8 +110,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2021-07-23",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -122,21 +122,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 125.79,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 120.92,
         "navCurrency": "RMB",
-        "totalNav": 1826682150.1,
+        "totalNav": 1755332334.17,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 12350000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/asia-semiconductor-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3119e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3119e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -157,8 +157,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Monthly at the Manager’s discretion.*",
         "listingDate": "2023-10-12",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -169,21 +169,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 7.05,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 7.07,
         "navCurrency": "USD",
-        "totalNav": 75354641.31,
+        "totalNav": 75575747.88,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 1365000,
         "managementFeePct": 0.35,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/asia-usd-investment-grade-bond-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3075e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3075e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -204,8 +204,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Semi-annually at the Manager’s discretion (March and September) *",
         "listingDate": "2022-08-19",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -216,21 +216,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 7.22,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 7.24,
         "navCurrency": "USD",
-        "totalNav": 38190480.01,
+        "totalNav": 38268601.98,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 675000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.4,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/bloomberg-msci-asia-ex-japan-green-bond-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3059e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3059e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -251,8 +251,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2019-07-25",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -263,21 +263,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 60.54,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 59.96,
         "navCurrency": "RMB",
-        "totalNav": 665567044.82,
+        "totalNav": 658930712.55,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 9350000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-biotech-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "http://investments.miraeasset.com.hk/docs/ETF/2820e.pdf?v=1.4"
+          "url": "http://investments.miraeasset.com.hk/docs/ETF/2820e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -298,8 +298,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2020-01-17",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -310,21 +310,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 74.59,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 72.85,
         "navCurrency": "RMB",
-        "totalNav": 359586784.91,
+        "totalNav": 351086270.34,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 4100000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-clean-energy-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/2809e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/2809e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -345,8 +345,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2019-07-25",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -357,21 +357,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 37.41,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 36.87,
         "navCurrency": "RMB",
-        "totalNav": 134159505.75,
+        "totalNav": 132175659.16,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 3050000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-cloud-computing-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "http://investments.miraeasset.com.hk/docs/ETF/2826e.pdf?v=1.4"
+          "url": "http://investments.miraeasset.com.hk/docs/ETF/2826e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -392,8 +392,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2020-01-17",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -404,21 +404,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 32.11,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 31.91,
         "navCurrency": "RMB",
-        "totalNav": 158572152.52,
+        "totalNav": 157524812.95,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 4200000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-consumer-brand-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/2806e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/2806e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -439,8 +439,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "prospectus for further details.\"> Annually (usually in May of each year) at the Manager’s discretion.",
         "listingDate": "2025-07-09",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -451,21 +451,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 80.27,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 77.46,
         "navCurrency": "HKD",
-        "totalNav": 172573790.38,
+        "totalNav": 166530061.63,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 2150000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-core-tech-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3448e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3448e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -486,8 +486,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2020-01-17",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -498,21 +498,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 63.99,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 62.07,
         "navCurrency": "RMB",
-        "totalNav": 677158628.85,
+        "totalNav": 656575500.97,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 9000000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-electric-vehicle-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/2845e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/2845e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -533,8 +533,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2021-03-11",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -545,21 +545,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 40.1,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 39.21,
         "navCurrency": "RMB",
-        "totalNav": 25934459.61,
+        "totalNav": 25349335.62,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 550000,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-global-leaders-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3050e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3050e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -580,8 +580,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "Annually at the Manager’s discretion",
         "listingDate": "2026-03-30",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -592,16 +592,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 10.95,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 10.81,
         "navCurrency": "HKD",
-        "totalNav": 822048956.09,
+        "totalNav": 812104937.98,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 75100000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-life-franklin-hk-us-equity-select-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [],
       "validation": {
@@ -622,8 +622,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion.*",
         "listingDate": "2023-11-20",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -634,21 +634,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 58.66,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 56.25,
         "navCurrency": "RMB",
-        "totalNav": 26880881.99,
+        "totalNav": 25769435.36,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 389750,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-little-giant-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/2815e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/2815e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -669,8 +669,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2023-08-04",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -681,21 +681,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 33.3,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 33.24,
         "navCurrency": "RMB",
-        "totalNav": 11746077.86,
+        "totalNav": 11721860.63,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 300000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-medtech-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/2841e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/2841e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -716,8 +716,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2026-09-15",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -728,16 +728,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 0.73,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 0.72,
         "navCurrency": "USD",
-        "totalNav": 268678322.16,
+        "totalNav": 264543870.22,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 47000000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/copper-miners-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [],
       "validation": {
@@ -758,8 +758,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2024-02-29",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -770,21 +770,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 8.05,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 7.96,
         "navCurrency": "HKD",
-        "totalNav": 3063195360.86,
+        "totalNav": 3028030425.92,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 380400000,
         "managementFeePct": 0.75,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3419e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3419e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -805,8 +805,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2024-11-26",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -817,21 +817,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 10.2,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 9.82,
         "navCurrency": "USD",
-        "totalNav": 3309176.59,
+        "totalNav": 3186289.67,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 41428,
         "managementFeePct": null,
         "ongoingChargesPct": 0.9,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/emerging-markets-asia-active-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3104e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3104e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -852,8 +852,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion.",
         "listingDate": "2022-03-21",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -864,21 +864,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 9.02,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 8.76,
         "navCurrency": "USD",
-        "totalNav": 7065232.91,
+        "totalNav": 6863952.84,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 100000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/ev-and-humanoid-robot-active-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3139e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3139e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -899,8 +899,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Semi-annually at the Manager’s discretion (March and September) *",
         "listingDate": "2022-10-19",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -911,21 +911,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "navPerShare": 52.62,
         "navCurrency": "RMB",
-        "totalNav": 17634698.48,
+        "totalNav": 17628627.75,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 285000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.3,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/ftse-china-policy-bank-bond-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "http://investments.miraeasset.com.hk/docs/ETF/3041e.pdf?v=1.4"
+          "url": "http://investments.miraeasset.com.hk/docs/ETF/3041e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -946,8 +946,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "prospectus for further details. \"> Annually (usually in May of each year) at the Manager’s discretion.",
         "listingDate": "2025-03-28",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -958,21 +958,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 75.2,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 73.6,
         "navCurrency": "HKD",
-        "totalNav": 2965759386.6,
+        "totalNav": 2902833031.45,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 39440000,
         "managementFeePct": 0.15,
         "ongoingChargesPct": 0.15,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/ftse-greater-china-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3470e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3470e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -993,8 +993,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "prospectus for further details.\"> Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2025-01-10",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1005,21 +1005,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 7.67,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 7.48,
         "navCurrency": "USD",
-        "totalNav": 15024891.37,
+        "totalNav": 14655310.08,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 250000,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/g2-tech-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3402e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3402e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1040,8 +1040,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "prospectus for further details. \"> Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2025-02-10",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1052,21 +1052,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 10.77,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 10.48,
         "navCurrency": "USD",
-        "totalNav": 14465631.41,
+        "totalNav": 14071896.79,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 171429,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-ai-infrastructure-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3401e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3401e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1087,8 +1087,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2020-08-07",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1099,21 +1099,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 39.29,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 38.5,
         "navCurrency": "RMB",
-        "totalNav": 646789252.02,
+        "totalNav": 633572057.41,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 14000000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-china-robotics-ai-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/2807e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/2807e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1134,8 +1134,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2020-08-07",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1146,21 +1146,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 59.55,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 58.57,
         "navCurrency": "RMB",
-        "totalNav": 2531107857.97,
+        "totalNav": 2488758763.88,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 36150000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-china-semiconductor-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3191e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3191e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1181,8 +1181,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2024-12-13",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1193,21 +1193,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "navPerShare": 6.99,
         "navCurrency": "USD",
-        "totalNav": 520614464.49,
+        "totalNav": 525014455.19,
         "totalNavCurrency": "HKD",
-        "outstandingUnits": 9510000,
+        "outstandingUnits": 9585000,
         "managementFeePct": 0.06,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-us-treasury-0-3-month-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3440e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3440e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1228,8 +1228,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2024-07-11",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1240,21 +1240,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 6.84,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 6.86,
         "navCurrency": "USD",
-        "totalNav": 379363403.09,
+        "totalNav": 380614785.43,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 7080000,
         "managementFeePct": 0.3,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-us-treasury-3-5-year-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3450e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3450e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1275,8 +1275,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2026-05-15",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1287,16 +1287,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 7.37,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 7.38,
         "navCurrency": "USD",
-        "totalNav": 86625989.91,
+        "totalNav": 86709686.91,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 1500000,
         "managementFeePct": 0.75,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/gold-covered-call-active-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [],
       "validation": {
@@ -1317,8 +1317,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2022-03-21",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1329,21 +1329,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 4.45,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 4.39,
         "navCurrency": "HKD",
-        "totalNav": 15703822.07,
+        "totalNav": 15487853.5,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 3000000,
         "managementFeePct": 0.29,
         "ongoingChargesPct": 0.29,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-esg-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3029e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3029e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1364,8 +1364,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "Monthly at the Manager’s discretion (Dividend rate is not guaranteed, distributions may be made out of capital#)",
         "listingDate": "2026-08-20",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1376,16 +1376,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 7.63,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 7.54,
         "navCurrency": "HKD",
-        "totalNav": 310766231.69,
+        "totalNav": 307348755.37,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 40750000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-high-dividend-yield-enhanced-income-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [],
       "validation": {
@@ -1406,8 +1406,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "Semi-annually at the Manager’s discretion (Mar and Sep)",
         "listingDate": "2013-06-17",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1418,21 +1418,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 28.92,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 28.6,
         "navCurrency": "HKD",
-        "totalNav": 6049644485.46,
+        "totalNav": 5983535036.04,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 209200000,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-high-dividend-yield-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "http://investments.miraeasset.com.hk/docs/ETF/3110e.pdf?v=1.4"
+          "url": "http://investments.miraeasset.com.hk/docs/ETF/3110e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1453,8 +1453,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2025-03-13",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1465,21 +1465,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 5.35,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 5.26,
         "navCurrency": "HKD",
-        "totalNav": 3690252908.57,
+        "totalNav": 3629612868.27,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 690400000,
         "managementFeePct": 0.75,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-tech-covered-call-active-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3417e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3417e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1500,8 +1500,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "Semi-annually (usually in March and Septemeber of each year) at the Manager’s discretion.*",
         "listingDate": "2023-03-30",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1512,21 +1512,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 4.35,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 4.29,
         "navCurrency": "HKD",
-        "totalNav": 1800731249.47,
+        "totalNav": 1775804428.19,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 413600000,
         "managementFeePct": 0.45,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-tech-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/2837e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/2837e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1547,8 +1547,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2024-02-29",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1559,21 +1559,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 7.3,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 7.23,
         "navCurrency": "HKD",
-        "totalNav": 18792882902.75,
+        "totalNav": 18617150567.81,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 2574800000,
         "managementFeePct": 0.75,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hscei-covered-call-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3416e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3416e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1594,8 +1594,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2024-11-26",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1606,21 +1606,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 6.72,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 6.69,
         "navCurrency": "USD",
-        "totalNav": 75876247.75,
+        "totalNav": 75528050.99,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 1441428,
         "managementFeePct": null,
         "ongoingChargesPct": 0.9,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/india-sector-leader-active-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3084e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3084e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1641,8 +1641,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion.*",
         "listingDate": "2024-03-19",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1653,21 +1653,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 50.11,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 50.28,
         "navCurrency": "HKD",
-        "totalNav": 9258240.59,
+        "totalNav": 9289100.15,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 184750,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/india-top-10-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3184e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3184e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1688,8 +1688,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion.*",
         "listingDate": "2023-11-24",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1700,21 +1700,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 12.55,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 12.34,
         "navCurrency": "USD",
-        "totalNav": 16235681.76,
+        "totalNav": 15969285.63,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 165200,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/innovative-bluechip-top-10-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "http://investments.miraeasset.com.hk/docs/ETF/3422e.pdf?v=1.4"
+          "url": "http://investments.miraeasset.com.hk/docs/ETF/3422e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1735,8 +1735,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Annually at the Manager's discretion (May in each year).",
         "listingDate": "2021-12-10",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1747,21 +1747,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 4.08,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 3.89,
         "navCurrency": "USD",
-        "totalNav": 9578554.33,
+        "totalNav": 9148071.4,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 300000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/innovative-finance-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3185e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3185e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1782,8 +1782,8 @@
         "baseCurrency": null,
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion.*",
         "listingDate": "2023-11-24",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1794,21 +1794,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 88.87,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 88.03,
         "navCurrency": "HKD",
-        "totalNav": 25274219.4,
+        "totalNav": 25028462.04,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 275000,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/japan-global-leaders-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3150e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3150e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1829,8 +1829,8 @@
         "baseCurrency": null,
         "distributionDescription": null,
         "listingDate": "2026-09-15",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1841,16 +1841,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "navPerShare": null,
         "navCurrency": null,
-        "totalNav": 93623611.13,
+        "totalNav": 88646588.76,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 13500000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.49,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/kospi-200-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [],
       "validation": {
@@ -1873,8 +1873,8 @@
         "baseCurrency": null,
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion.*",
         "listingDate": "2024-03-19",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1885,21 +1885,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "navPerShare": null,
         "navCurrency": null,
-        "totalNav": 8030827.09,
+        "totalNav": 7812563.72,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 125000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/kpop-and-culture-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3158e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3158e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1922,8 +1922,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "prospectus for further details.\"> Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2025-06-09",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1934,21 +1934,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 9.33,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 9.13,
         "navCurrency": "USD",
-        "totalNav": 561053960.46,
+        "totalNav": 549088025.93,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 7680000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.18,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/msci-asia-pacific-ex-japan-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3064e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3064e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -1969,8 +1969,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "Annually at the Manager’s discretion (May in each year)",
         "listingDate": "2013-06-17",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1981,21 +1981,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 29.62,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 29.16,
         "navCurrency": "HKD",
-        "totalNav": 355464436.41,
+        "totalNav": 349908863.73,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 12000000,
         "managementFeePct": 0.18,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/msci-china-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "http://investments.miraeasset.com.hk/docs/ETF/3040e.pdf?v=1.4"
+          "url": "http://investments.miraeasset.com.hk/docs/ETF/3040e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -2016,8 +2016,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2025-09-30",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2028,21 +2028,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 9.37,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 9.13,
         "navCurrency": "USD",
-        "totalNav": 594699263,
+        "totalNav": 579551490.31,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 8100000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/nasdaq-100-covered-call-active-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3451e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3451e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -2063,8 +2063,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2025-08-29",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2075,21 +2075,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 9.7,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 9.61,
         "navCurrency": "USD",
-        "totalNav": 398718793.68,
+        "totalNav": 395221662.32,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 5250000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/sp-500-covered-call-active-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "https://investments.miraeasset.com.hk/docs/ETF/3415e.pdf?v=1.4"
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/3415e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -2110,8 +2110,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "Annually at Manager's discretion (March)",
         "listingDate": "2016-06-16",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2122,21 +2122,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 9.01,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 8.88,
         "navCurrency": "HKD",
-        "totalNav": 78848547.61,
+        "totalNav": 71032331.41,
         "totalNavCurrency": "HKD",
-        "outstandingUnits": 8750000,
+        "outstandingUnits": 8000000,
         "managementFeePct": 0.75,
         "ongoingChargesPct": 2.42,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/sp-crude-oil-futures-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "http://investments.miraeasset.com.hk/docs/ETF/3097e.pdf?v=1.4"
+          "url": "http://investments.miraeasset.com.hk/docs/ETF/3097e.pdf?v=1.5"
         }
       ],
       "validation": {
@@ -2157,8 +2157,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Annually (usually in Septemeber of each year) at the Manager’s discretion.*",
         "listingDate": "2023-06-29",
-        "asOfDate": "2026-12-03",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "asOfDate": "2026-12-04",
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2169,21 +2169,21 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-03",
-        "navPerShare": 146.08,
+        "asOfDate": "2026-12-04",
+        "navPerShare": 146.1,
         "navCurrency": "USD",
-        "totalNav": 1468032817.74,
+        "totalNav": 1468539952.55,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 1283000,
         "managementFeePct": 0.05,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/usd-money-market-etf/",
-        "collectedAt": "2026-12-04T21:50:40.442Z"
+        "collectedAt": "2026-12-08T03:23:15.503Z"
       },
       "documents": [
         {
           "type": "fact_sheet",
-          "url": "http://investments.miraeasset.com.hk/docs/ETF/3137e.pdf?v=1.4"
+          "url": "http://investments.miraeasset.com.hk/docs/ETF/3137e.pdf?v=1.5"
         }
       ],
       "validation": {
