@@ -1,8 +1,8 @@
 window.HK_ETF_CHANGES = {
   "schemaVersion": "catalog-change-radar-v1",
-  "generatedAt": "2026-12-09T00:35:11.073Z",
-  "previousCollectedAt": "2026-12-08T03:24:34.554Z",
-  "currentCollectedAt": "2026-12-09T00:35:09.624Z",
+  "generatedAt": "2026-12-10T04:57:52.866Z",
+  "previousCollectedAt": "2026-12-09T00:35:09.624Z",
+  "currentCollectedAt": "2026-12-10T04:57:51.330Z",
   "previousRecordCount": 48,
   "currentRecordCount": 48,
   "latestSummary": {
