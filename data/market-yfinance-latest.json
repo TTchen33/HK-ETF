@@ -1,11 +1,11 @@
 {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-10T20:27:01.334354+00:00",
+  "fetchedAt": "2026-12-11T01:13:16.728415+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
-  "recordsFresh": 10,
+  "recordsFresh": 11,
   "records": [
     {
       "stockCode": "03488",
@@ -6213,8 +6213,8 @@
       "open": 139.95,
       "high": 140.9,
       "low": 137.5,
-      "volume": 30075,
-      "turnoverEstimate": 4186312.56,
+      "volume": 30050,
+      "turnoverEstimate": 4182892.56,
       "asOf": "2026-12-10T15:55:00+08:00",
       "candles": [
         {
@@ -6879,15 +6879,13 @@
         }
       ],
       "flowProxy": {
-        "buyTurnover": 3080872.58,
-        "sellTurnover": 838903.73,
-        "neutralTurnover": 266536.26,
-        "netTurnover": 2241968.85,
-        "buyRatio": 78.6,
+        "buyTurnover": 1701887.52,
+        "sellTurnover": 2228228.79,
+        "neutralTurnover": 252776.26,
+        "netTurnover": -526341.27,
+        "buyRatio": 43.3,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
-      },
-      "stale": true,
-      "refreshError": "No daily price history returned"
+      }
     },
     {
       "stockCode": "3448",
@@ -7587,10 +7585,6 @@
       "quoteCurrency": "HKD",
       "rates": [
         {
-          "date": "2026-08-07",
-          "close": 7.8443
-        },
-        {
           "date": "2026-08-10",
           "close": 7.84519
         },
@@ -7944,7 +7938,11 @@
         },
         {
           "date": "2026-12-10",
-          "close": 7.8331
+          "close": 7.82706
+        },
+        {
+          "date": "2026-12-11",
+          "close": 7.83136
         }
       ]
     },
@@ -7954,10 +7952,6 @@
       "baseCurrency": "RMB",
       "quoteCurrency": "HKD",
       "rates": [
-        {
-          "date": "2026-08-07",
-          "close": 1.162284
-        },
         {
           "date": "2026-08-10",
           "close": 1.16263
@@ -8312,7 +8306,11 @@
         },
         {
           "date": "2026-12-10",
-          "close": 1.1725
+          "close": 1.172659
+        },
+        {
+          "date": "2026-12-11",
+          "close": 1.1715
         }
       ]
     }
