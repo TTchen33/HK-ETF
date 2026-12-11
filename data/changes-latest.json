@@ -1,13 +1,13 @@
 {
   "schemaVersion": "catalog-change-radar-v1",
-  "generatedAt": "2026-12-10T04:57:52.866Z",
-  "previousCollectedAt": "2026-12-09T00:35:09.624Z",
-  "currentCollectedAt": "2026-12-10T04:57:51.330Z",
+  "generatedAt": "2026-12-11T07:00:53.150Z",
+  "previousCollectedAt": "2026-12-10T04:57:51.330Z",
+  "currentCollectedAt": "2026-12-11T07:00:51.385Z",
   "previousRecordCount": 48,
-  "currentRecordCount": 48,
+  "currentRecordCount": 50,
   "latestSummary": {
-    "total": 0,
-    "new": 0,
+    "total": 2,
+    "new": 2,
     "removed": 0,
     "fee": 0,
     "benchmark": 0,
@@ -16,8 +16,8 @@
     "metadata": 0
   },
   "historySummary": {
-    "total": 56,
-    "new": 38,
+    "total": 58,
+    "new": 40,
     "removed": 1,
     "fee": 0,
     "benchmark": 0,
@@ -26,6 +26,40 @@
     "metadata": 0
   },
   "events": [
+    {
+      "id": "8d8f11de5fc9ac5b",
+      "type": "product_added",
+      "category": "new",
+      "severity": "info",
+      "detectedAt": "2026-12-11T07:00:51.385Z",
+      "stockCode": "7248",
+      "name": "Global X KOSPI 200 Daily (2x) Leveraged Product",
+      "issuer": "Global X Hong Kong",
+      "summary": "发现新 ETF：Global X KOSPI 200 Daily (2x) Leveraged Product",
+      "before": null,
+      "after": {
+        "stockCode": "7248",
+        "listingDate": "2026-12-11"
+      },
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/kospi-200-daily-2x-leveraged-product/"
+    },
+    {
+      "id": "ed140420a19390eb",
+      "type": "product_added",
+      "category": "new",
+      "severity": "info",
+      "detectedAt": "2026-12-11T07:00:51.385Z",
+      "stockCode": "7548",
+      "name": "Global X KOSPI 200 Daily (-2x) Inverse Product",
+      "issuer": "Global X Hong Kong",
+      "summary": "发现新 ETF：Global X KOSPI 200 Daily (-2x) Inverse Product",
+      "before": null,
+      "after": {
+        "stockCode": "7548",
+        "listingDate": "2026-12-11"
+      },
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/kospi-200-daily-2x-inverse-product/"
+    },
     {
       "id": "039f3118859fce72",
       "type": "aum_jump",
