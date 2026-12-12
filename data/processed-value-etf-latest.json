@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T07:00:51.385Z",
+  "collectedAt": "2026-12-12T06:58:52.166Z",
   "source": "Value ETF public product pages",
   "collectionMode": "configured pilot list",
   "records": [
@@ -11,40 +11,44 @@
         "assetClass": "equity",
         "investmentRegion": "Hong Kong / United States",
         "managementStyle": "passive",
-        "investmentObjective": "The investment objective of the Fund is to provide investment results that, before deduction of fees and expenses, closely correspond to the performance of the CCX HK-US Dividend Low Volatility Index (HKD Net Return).",
-        "underlyingBenchmark": "CCX HK-US Dividend Low Volatility Index (HKD Net Return)",
-        "baseCurrency": "HKD",
+        "investmentObjective": null,
+        "underlyingBenchmark": null,
+        "baseCurrency": null,
         "distributionDescription": null,
-        "listingDate": "2026-03-31",
-        "asOfDate": "2026-12-10",
-        "collectedAt": "2026-12-11T07:00:51.385Z",
+        "listingDate": null,
+        "asOfDate": null,
+        "collectedAt": "2026-12-12T06:58:52.166Z",
         "productStructure": {
-          "manager": "Value Partners Hong Kong Limited"
+          "manager": null
         }
       },
       "listingCounter": {
         "exchange": "HKEX",
         "stockCode": "03488",
-        "tradingCurrency": "HKD",
+        "tradingCurrency": null,
         "isin": null,
-        "boardLotSize": 100,
+        "boardLotSize": null,
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-10",
-        "navPerShare": 16.0585,
-        "navCurrency": "HKD",
-        "totalNav": 1002222345.32,
-        "totalNavCurrency": "HKD",
+        "asOfDate": null,
+        "navPerShare": null,
+        "navCurrency": null,
+        "totalNav": null,
+        "totalNavCurrency": null,
         "outstandingUnits": null,
-        "managementFeePct": 0.9,
-        "ongoingChargesPct": 1.15,
+        "managementFeePct": null,
+        "ongoingChargesPct": null,
         "sourceUrl": "https://www.valueetf.com.hk/eng/value-partners-hk-us-dividend-low-volatility-etf-3488.html",
-        "collectedAt": "2026-12-11T07:00:51.385Z"
+        "collectedAt": "2026-12-12T06:58:52.166Z"
       },
       "documents": [],
       "validation": {
-        "warnings": [],
+        "warnings": [
+          "投资目标无法解析",
+          "费率字段无法解析",
+          "最新日终净值无法解析"
+        ],
         "parserVersion": "value-etf-v0.1"
       }
     }

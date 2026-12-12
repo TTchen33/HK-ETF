@@ -2,6 +2,40 @@
   "schemaVersion": "catalog-change-radar-v1",
   "events": [
     {
+      "id": "f8b71cef8c379373",
+      "type": "benchmark_changed",
+      "category": "benchmark",
+      "severity": "watch",
+      "detectedAt": "2026-12-12T06:58:52.166Z",
+      "stockCode": "03488",
+      "name": "Value Partners HK-US Dividend Low Volatility ETF",
+      "issuer": "Value Partners Hong Kong Limited",
+      "summary": "追踪指数／基准发生变化",
+      "before": "CCX HK-US Dividend Low Volatility Index (HKD Net Return)",
+      "after": null,
+      "sourceUrl": "https://www.valueetf.com.hk/eng/value-partners-hk-us-dividend-low-volatility-etf-3488.html"
+    },
+    {
+      "id": "40125dbe422a6b7a",
+      "type": "fee_changed",
+      "category": "fee",
+      "severity": "high",
+      "detectedAt": "2026-12-12T06:58:52.166Z",
+      "stockCode": "03488",
+      "name": "Value Partners HK-US Dividend Low Volatility ETF",
+      "issuer": "Value Partners Hong Kong Limited",
+      "summary": "管理费／持续费用发生变化",
+      "before": {
+        "managementFeePct": 0.9,
+        "ongoingChargesPct": 1.15
+      },
+      "after": {
+        "managementFeePct": null,
+        "ongoingChargesPct": null
+      },
+      "sourceUrl": "https://www.valueetf.com.hk/eng/value-partners-hk-us-dividend-low-volatility-etf-3488.html"
+    },
+    {
       "id": "8d8f11de5fc9ac5b",
       "type": "product_added",
       "category": "new",
