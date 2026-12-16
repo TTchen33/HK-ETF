@@ -1,7 +1,7 @@
 {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-16T18:41:55.784838+00:00",
+  "fetchedAt": "2026-12-16T22:07:02.434895+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
@@ -7942,7 +7942,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 7.835
+          "close": 7.8344
         }
       ]
     },
@@ -8310,7 +8310,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 1.1664
+          "close": 1.1662
         }
       ]
     }
