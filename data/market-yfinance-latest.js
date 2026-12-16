@@ -1,7 +1,7 @@
 window.HK_ETF_MARKET = {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-16T12:47:01.778453+00:00",
+  "fetchedAt": "2026-12-16T12:57:57.004762+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
@@ -7942,7 +7942,7 @@ window.HK_ETF_MARKET = {
         },
         {
           "date": "2026-12-16",
-          "close": 7.8337
+          "close": 7.83406
         }
       ]
     },
@@ -8310,10 +8310,9 @@ window.HK_ETF_MARKET = {
         },
         {
           "date": "2026-12-16",
-          "close": 1.1668
+          "close": 1.1663
         }
-      ],
-      "stale": true
+      ]
     }
   ],
   "disclaimer": "数据来自 yfinance 使用的 Yahoo Finance 公开接口，可能延迟、缺失或调整，仅供教育与研究展示。"
