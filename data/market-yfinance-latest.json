@@ -1,7 +1,7 @@
 {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-15T20:58:03.444793+00:00",
+  "fetchedAt": "2026-12-16T00:51:03.175537+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
@@ -7585,10 +7585,6 @@
       "quoteCurrency": "HKD",
       "rates": [
         {
-          "date": "2026-08-12",
-          "close": 7.84641
-        },
-        {
           "date": "2026-08-13",
           "close": 7.8463
         },
@@ -7942,7 +7938,11 @@
         },
         {
           "date": "2026-12-15",
-          "close": 7.8348
+          "close": 7.83309
+        },
+        {
+          "date": "2026-12-16",
+          "close": 7.83424
         }
       ]
     },
@@ -8310,7 +8310,7 @@
         },
         {
           "date": "2026-12-15",
-          "close": 1.1688
+          "close": 1.17284
         }
       ]
     }
