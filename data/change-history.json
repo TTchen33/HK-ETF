@@ -2,6 +2,27 @@
   "schemaVersion": "catalog-change-radar-v1",
   "events": [
     {
+      "id": "7cbf70509e1b5664",
+      "type": "aum_jump",
+      "category": "scale",
+      "severity": "watch",
+      "detectedAt": "2026-12-16T06:56:52.810Z",
+      "stockCode": "7548",
+      "name": "Global X KOSPI 200 Daily (-2x) Inverse Product",
+      "issuer": "Global X Hong Kong",
+      "summary": "基金规模较上一版本增加 26.1%",
+      "before": {
+        "value": 64858222.14,
+        "currency": "HKD"
+      },
+      "after": {
+        "value": 81795106.09,
+        "currency": "HKD",
+        "changePct": 26.11
+      },
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/kospi-200-daily-2x-inverse-product/"
+    },
+    {
       "id": "f8b71cef8c379373",
       "type": "benchmark_changed",
       "category": "benchmark",

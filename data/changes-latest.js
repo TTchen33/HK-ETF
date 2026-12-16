@@ -1,31 +1,52 @@
 window.HK_ETF_CHANGES = {
   "schemaVersion": "catalog-change-radar-v1",
-  "generatedAt": "2026-12-15T11:15:15.435Z",
-  "previousCollectedAt": "2026-12-12T06:58:52.166Z",
-  "currentCollectedAt": "2026-12-15T11:15:13.224Z",
+  "generatedAt": "2026-12-16T06:56:54.278Z",
+  "previousCollectedAt": "2026-12-15T11:15:13.224Z",
+  "currentCollectedAt": "2026-12-16T06:56:52.810Z",
   "previousRecordCount": 50,
   "currentRecordCount": 50,
   "latestSummary": {
-    "total": 0,
+    "total": 1,
     "new": 0,
     "removed": 0,
     "fee": 0,
     "benchmark": 0,
     "status": 0,
-    "scale": 0,
+    "scale": 1,
     "metadata": 0
   },
   "historySummary": {
-    "total": 60,
+    "total": 61,
     "new": 40,
     "removed": 1,
     "fee": 1,
     "benchmark": 1,
     "status": 0,
-    "scale": 17,
+    "scale": 18,
     "metadata": 0
   },
   "events": [
+    {
+      "id": "7cbf70509e1b5664",
+      "type": "aum_jump",
+      "category": "scale",
+      "severity": "watch",
+      "detectedAt": "2026-12-16T06:56:52.810Z",
+      "stockCode": "7548",
+      "name": "Global X KOSPI 200 Daily (-2x) Inverse Product",
+      "issuer": "Global X Hong Kong",
+      "summary": "基金规模较上一版本增加 26.1%",
+      "before": {
+        "value": 64858222.14,
+        "currency": "HKD"
+      },
+      "after": {
+        "value": 81795106.09,
+        "currency": "HKD",
+        "changePct": 26.11
+      },
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/kospi-200-daily-2x-inverse-product/"
+    },
     {
       "id": "f8b71cef8c379373",
       "type": "benchmark_changed",
