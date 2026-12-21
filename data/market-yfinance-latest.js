@@ -1,7 +1,7 @@
 window.HK_ETF_MARKET = {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-21T12:29:46.132535+00:00",
+  "fetchedAt": "2026-12-21T17:39:45.234662+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
@@ -15,9 +15,9 @@ window.HK_ETF_MARKET = {
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 16.15,
-      "previousClose": 15.93,
-      "change": 0.22,
-      "changePct": 1.381,
+      "previousClose": 15.91,
+      "change": 0.24,
+      "changePct": 1.5085,
       "open": 16.15,
       "high": 16.22,
       "low": 16.08,
@@ -25,6 +25,16 @@ window.HK_ETF_MARKET = {
       "turnoverEstimate": 38046572.34,
       "asOf": "2026-12-21T15:55:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-15",
+          "open": 15.92,
+          "high": 15.97,
+          "low": 15.85,
+          "close": 15.9,
+          "volume": 10200,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-16",
           "open": 15.95,
@@ -62,7 +72,7 @@ window.HK_ETF_MARKET = {
           "low": 15.9,
           "close": 16.09,
           "volume": 214800,
-          "ma5": null,
+          "ma5": 15.952,
           "ma20": null
         },
         {
@@ -213,7 +223,7 @@ window.HK_ETF_MARKET = {
           "close": 16.03,
           "volume": 78100,
           "ma5": 15.87,
-          "ma20": null
+          "ma20": 15.842
         },
         {
           "date": "2026-10-14",
@@ -674,16 +684,6 @@ window.HK_ETF_MARKET = {
           "volume": 436500,
           "ma5": 16.016,
           "ma20": 16.1735
-        },
-        {
-          "date": "2026-12-21",
-          "open": 16.15,
-          "high": 16.22,
-          "low": 16.08,
-          "close": 16.15,
-          "volume": 2380100,
-          "ma5": 16.03,
-          "ma20": 16.1745
         }
       ],
       "flowProxy": {
@@ -703,9 +703,9 @@ window.HK_ETF_MARKET = {
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 37.78,
-      "previousClose": 37.42,
-      "change": 0.36,
-      "changePct": 0.9621,
+      "previousClose": 37.78,
+      "change": 0,
+      "changePct": 0,
       "open": 37.76,
       "high": 38,
       "low": 37.6,
@@ -713,6 +713,16 @@ window.HK_ETF_MARKET = {
       "turnoverEstimate": 262829.32,
       "asOf": "2026-12-21T14:00:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-15",
+          "open": 37.5,
+          "high": 37.5,
+          "low": 37.28,
+          "close": 37.28,
+          "volume": 2600,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-16",
           "open": 37.24,
@@ -750,7 +760,7 @@ window.HK_ETF_MARKET = {
           "low": 37.3,
           "close": 37.58,
           "volume": 1692,
-          "ma5": null,
+          "ma5": 37.324,
           "ma20": null
         },
         {
@@ -901,7 +911,7 @@ window.HK_ETF_MARKET = {
           "close": 36.64,
           "volume": 476,
           "ma5": 36.428,
-          "ma20": null
+          "ma20": 36.742
         },
         {
           "date": "2026-10-14",
@@ -1362,16 +1372,6 @@ window.HK_ETF_MARKET = {
           "volume": 1300,
           "ma5": 38.14,
           "ma20": 37.926
-        },
-        {
-          "date": "2026-12-21",
-          "open": 37.76,
-          "high": 38,
-          "low": 37.6,
-          "close": 37.78,
-          "volume": 6863,
-          "ma5": 38.056,
-          "ma20": 37.914
         }
       ],
       "flowProxy": {
@@ -1391,9 +1391,9 @@ window.HK_ETF_MARKET = {
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 84.76,
-      "previousClose": 83.88,
-      "change": 0.88,
-      "changePct": 1.0491,
+      "previousClose": 84.82,
+      "change": -0.06,
+      "changePct": -0.0707,
       "open": 84.12,
       "high": 84.76,
       "low": 84.12,
@@ -1401,6 +1401,16 @@ window.HK_ETF_MARKET = {
       "turnoverEstimate": 640691.45,
       "asOf": "2026-12-21T15:55:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-15",
+          "open": 96.52,
+          "high": 96.86,
+          "low": 96.28,
+          "close": 96.38,
+          "volume": 3100,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-16",
           "open": 96.38,
@@ -1438,7 +1448,7 @@ window.HK_ETF_MARKET = {
           "low": 98.04,
           "close": 98.38,
           "volume": 3375,
-          "ma5": null,
+          "ma5": 97.144,
           "ma20": null
         },
         {
@@ -1589,7 +1599,7 @@ window.HK_ETF_MARKET = {
           "close": 93.24,
           "volume": 5950,
           "ma5": 94.164,
-          "ma20": null
+          "ma20": 95.555
         },
         {
           "date": "2026-10-14",
@@ -2050,16 +2060,6 @@ window.HK_ETF_MARKET = {
           "volume": 49550,
           "ma5": 85.164,
           "ma20": 85.846
-        },
-        {
-          "date": "2026-12-21",
-          "open": 84.12,
-          "high": 84.76,
-          "low": 84.12,
-          "close": 84.76,
-          "volume": 7929,
-          "ma5": 85.068,
-          "ma20": 85.819
         }
       ],
       "flowProxy": {
@@ -2079,9 +2079,9 @@ window.HK_ETF_MARKET = {
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 71.82,
-      "previousClose": 69.82,
-      "change": 2,
-      "changePct": 2.8645,
+      "previousClose": 70,
+      "change": 1.82,
+      "changePct": 2.6,
       "open": 70.58,
       "high": 72.08,
       "low": 70.48,
@@ -2089,6 +2089,16 @@ window.HK_ETF_MARKET = {
       "turnoverEstimate": 304282,
       "asOf": "2026-12-21T15:35:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-15",
+          "open": 72.46,
+          "high": 72.46,
+          "low": 72.16,
+          "close": 72.16,
+          "volume": 1800,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-16",
           "open": 72,
@@ -2126,7 +2136,7 @@ window.HK_ETF_MARKET = {
           "low": 73.6,
           "close": 76.9,
           "volume": 35128,
-          "ma5": null,
+          "ma5": 73.536,
           "ma20": null
         },
         {
@@ -2277,7 +2287,7 @@ window.HK_ETF_MARKET = {
           "close": 71.8,
           "volume": 8919,
           "ma5": 73.984,
-          "ma20": null
+          "ma20": 74.981
         },
         {
           "date": "2026-10-14",
@@ -2738,16 +2748,6 @@ window.HK_ETF_MARKET = {
           "volume": 3500,
           "ma5": 69.948,
           "ma20": 68.756
-        },
-        {
-          "date": "2026-12-21",
-          "open": 70.58,
-          "high": 72.08,
-          "low": 70.5,
-          "close": 71.82,
-          "volume": 6950,
-          "ma5": 70.28,
-          "ma20": 69.169
         }
       ],
       "flowProxy": {
@@ -2766,17 +2766,27 @@ window.HK_ETF_MARKET = {
       "status": "ok",
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
-      "lastPrice": 44.88,
-      "previousClose": 43.64,
-      "change": 1.24,
-      "changePct": 2.8414,
+      "lastPrice": 44.96,
+      "previousClose": 43.5,
+      "change": 1.46,
+      "changePct": 3.3563,
       "open": 43.64,
       "high": 45.2,
       "low": 43.64,
       "volume": 4300,
-      "turnoverEstimate": 192719,
+      "turnoverEstimate": 192991,
       "asOf": "2026-12-21T14:00:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-15",
+          "open": 51.32,
+          "high": 51.84,
+          "low": 51.08,
+          "close": 51.08,
+          "volume": 2150,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-16",
           "open": 51.28,
@@ -2814,7 +2824,7 @@ window.HK_ETF_MARKET = {
           "low": 52.34,
           "close": 52.72,
           "volume": 8000,
-          "ma5": null,
+          "ma5": 51.612,
           "ma20": null
         },
         {
@@ -2965,7 +2975,7 @@ window.HK_ETF_MARKET = {
           "close": 49.78,
           "volume": 0,
           "ma5": 49.692,
-          "ma20": null
+          "ma20": 50.856
         },
         {
           "date": "2026-10-14",
@@ -3426,23 +3436,13 @@ window.HK_ETF_MARKET = {
           "volume": 650,
           "ma5": 43.984,
           "ma20": 43.026
-        },
-        {
-          "date": "2026-12-21",
-          "open": 43.64,
-          "high": 44.82,
-          "low": 43.64,
-          "close": 44.96,
-          "volume": 5800,
-          "ma5": 44.124,
-          "ma20": 43.238
         }
       ],
       "flowProxy": {
-        "buyTurnover": 181544,
+        "buyTurnover": 181816,
         "sellTurnover": 0,
         "neutralTurnover": 11175,
-        "netTurnover": 181544,
+        "netTurnover": 181816,
         "buyRatio": 100,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
@@ -4842,6 +4842,16 @@ window.HK_ETF_MARKET = {
       "asOf": "2026-12-21T11:35:00+08:00",
       "candles": [
         {
+          "date": "2026-09-15",
+          "open": 57.16,
+          "high": 57.16,
+          "low": 56.98,
+          "close": 56.98,
+          "volume": 800,
+          "ma5": null,
+          "ma20": null
+        },
+        {
           "date": "2026-09-16",
           "open": 56.98,
           "high": 56.98,
@@ -4878,7 +4888,7 @@ window.HK_ETF_MARKET = {
           "low": 56.98,
           "close": 56.98,
           "volume": 19450,
-          "ma5": null,
+          "ma5": 57.016,
           "ma20": null
         },
         {
@@ -5029,7 +5039,7 @@ window.HK_ETF_MARKET = {
           "close": 56.92,
           "volume": 1050,
           "ma5": 56.752,
-          "ma20": null
+          "ma20": 56.789
         },
         {
           "date": "2026-10-14",
@@ -5490,16 +5500,6 @@ window.HK_ETF_MARKET = {
           "volume": 0,
           "ma5": 56.268,
           "ma20": 56.372
-        },
-        {
-          "date": "2026-12-21",
-          "open": 56.48,
-          "high": 56.48,
-          "low": 56.48,
-          "close": 56.48,
-          "volume": 150,
-          "ma5": 56.316,
-          "ma20": 56.371
         }
       ],
       "flowProxy": {
@@ -5519,9 +5519,9 @@ window.HK_ETF_MARKET = {
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 94.1,
-      "previousClose": 90.72,
-      "change": 3.38,
-      "changePct": 3.7257,
+      "previousClose": 88.92,
+      "change": 5.18,
+      "changePct": 5.8255,
       "open": 92.52,
       "high": 94.1,
       "low": 92.48,
@@ -5529,6 +5529,16 @@ window.HK_ETF_MARKET = {
       "turnoverEstimate": 4688,
       "asOf": "2026-12-21T14:10:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-15",
+          "open": 104.6,
+          "high": 104.6,
+          "low": 103.8,
+          "close": 103.9,
+          "volume": 7125,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-16",
           "open": 103.8,
@@ -5566,7 +5576,7 @@ window.HK_ETF_MARKET = {
           "low": 104.5,
           "close": 104.5,
           "volume": 3600,
-          "ma5": null,
+          "ma5": 104.11,
           "ma20": null
         },
         {
@@ -5717,7 +5727,7 @@ window.HK_ETF_MARKET = {
           "close": 102.4,
           "volume": 1100,
           "ma5": 102.42,
-          "ma20": null
+          "ma20": 103.45
         },
         {
           "date": "2026-10-14",
@@ -6178,16 +6188,6 @@ window.HK_ETF_MARKET = {
           "volume": 0,
           "ma5": 90.024,
           "ma20": 92.322
-        },
-        {
-          "date": "2026-12-21",
-          "open": 92.52,
-          "high": 94.1,
-          "low": 92.48,
-          "close": 94.1,
-          "volume": 1250,
-          "ma5": 90.844,
-          "ma20": 92.327
         }
       ],
       "flowProxy": {
@@ -6207,16 +6207,26 @@ window.HK_ETF_MARKET = {
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 138.5,
-      "previousClose": 135.9,
-      "change": 2.6,
-      "changePct": 1.9132,
+      "previousClose": 131.35,
+      "change": 7.15,
+      "changePct": 5.4435,
       "open": 135.95,
       "high": 139.3,
       "low": 135.95,
-      "volume": 22325,
-      "turnoverEstimate": 3089882.48,
+      "volume": 22225,
+      "turnoverEstimate": 3076032.48,
       "asOf": "2026-12-21T16:05:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-15",
+          "open": 173.1,
+          "high": 173.6,
+          "low": 170.45,
+          "close": 171.15,
+          "volume": 21895,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-16",
           "open": 171,
@@ -6254,7 +6264,7 @@ window.HK_ETF_MARKET = {
           "low": 181.55,
           "close": 183.1,
           "volume": 79965,
-          "ma5": null,
+          "ma5": 176.74,
           "ma20": null
         },
         {
@@ -6405,7 +6415,7 @@ window.HK_ETF_MARKET = {
           "close": 168.95,
           "volume": 223850,
           "ma5": 177.31,
-          "ma20": null
+          "ma20": 180.68
         },
         {
           "date": "2026-10-14",
@@ -6866,24 +6876,14 @@ window.HK_ETF_MARKET = {
           "volume": 44025,
           "ma5": 132.5,
           "ma20": 135.8675
-        },
-        {
-          "date": "2026-12-21",
-          "open": 135.95,
-          "high": 139.3,
-          "low": 135.95,
-          "close": 138.5,
-          "volume": 23525,
-          "ma5": 133.96,
-          "ma20": 136.41
         }
       ],
       "flowProxy": {
         "buyTurnover": 1567081.2,
-        "sellTurnover": 576445,
+        "sellTurnover": 562595,
         "neutralTurnover": 946356.28,
-        "netTurnover": 990636.19,
-        "buyRatio": 73.11,
+        "netTurnover": 1004486.19,
+        "buyRatio": 73.58,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
     },
@@ -6895,9 +6895,9 @@ window.HK_ETF_MARKET = {
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 77.8,
-      "previousClose": 77.7,
-      "change": 0.1,
-      "changePct": 0.1287,
+      "previousClose": 77.14,
+      "change": 0.66,
+      "changePct": 0.8556,
       "open": 78,
       "high": 78.58,
       "low": 77.42,
@@ -6905,6 +6905,16 @@ window.HK_ETF_MARKET = {
       "turnoverEstimate": 226403.42,
       "asOf": "2026-12-21T13:45:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-15",
+          "open": 109.35,
+          "high": 110.25,
+          "low": 107.6,
+          "close": 108.05,
+          "volume": 8849,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-16",
           "open": 110.8,
@@ -6942,7 +6952,7 @@ window.HK_ETF_MARKET = {
           "low": 113.7,
           "close": 114.6,
           "volume": 1966,
-          "ma5": null,
+          "ma5": 111.32,
           "ma20": null
         },
         {
@@ -7093,7 +7103,7 @@ window.HK_ETF_MARKET = {
           "close": 97.66,
           "volume": 4001,
           "ma5": 100.942,
-          "ma20": null
+          "ma20": 107.2205
         },
         {
           "date": "2026-10-14",
@@ -7554,16 +7564,6 @@ window.HK_ETF_MARKET = {
           "volume": 0,
           "ma5": 76.828,
           "ma20": 77.179
-        },
-        {
-          "date": "2026-12-21",
-          "open": 78.36,
-          "high": 78.58,
-          "low": 77.54,
-          "close": 77.8,
-          "volume": 2883,
-          "ma5": 77.248,
-          "ma20": 77.379
         }
       ],
       "flowProxy": {
@@ -7942,7 +7942,7 @@ window.HK_ETF_MARKET = {
         },
         {
           "date": "2026-12-21",
-          "close": 7.8301
+          "close": 7.8296
         }
       ]
     },
@@ -8310,7 +8310,7 @@ window.HK_ETF_MARKET = {
         },
         {
           "date": "2026-12-21",
-          "close": 1.1671
+          "close": 1.1666
         }
       ]
     }
