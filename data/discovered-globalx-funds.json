@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T18:40:21.699Z",
+  "collectedAt": "2026-12-21T21:57:27.711Z",
   "issuer": "Global X Hong Kong",
   "discoveryMethod": "public robots.txt and sitemap files",
   "source": "https://www.globalxetfs.com.hk/robots.txt",
@@ -150,11 +150,6 @@
       "status": "discovered_unverified"
     },
     {
-      "issuerProductUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-esg-etf/",
-      "slug": "hang-seng-esg-etf",
-      "status": "discovered_unverified"
-    },
-    {
       "issuerProductUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-high-dividend-yield-enhanced-income-etf/",
       "slug": "hang-seng-high-dividend-yield-enhanced-income-etf",
       "status": "discovered_unverified"
@@ -162,6 +157,11 @@
     {
       "issuerProductUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-high-dividend-yield-etf/",
       "slug": "hang-seng-high-dividend-yield-etf",
+      "status": "discovered_unverified"
+    },
+    {
+      "issuerProductUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-index-etf/",
+      "slug": "hang-seng-index-etf",
       "status": "discovered_unverified"
     },
     {

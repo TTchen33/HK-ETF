@@ -1,31 +1,79 @@
 window.HK_ETF_CHANGES = {
   "schemaVersion": "catalog-change-radar-v1",
-  "generatedAt": "2026-12-18T18:42:18.084Z",
-  "previousCollectedAt": "2026-12-17T18:53:41.592Z",
-  "currentCollectedAt": "2026-12-18T18:42:16.776Z",
+  "generatedAt": "2026-12-21T21:59:30.033Z",
+  "previousCollectedAt": "2026-12-18T18:42:16.776Z",
+  "currentCollectedAt": "2026-12-21T21:59:28.793Z",
   "previousRecordCount": 50,
   "currentRecordCount": 50,
   "latestSummary": {
-    "total": 0,
+    "total": 3,
     "new": 0,
     "removed": 0,
-    "fee": 0,
-    "benchmark": 0,
-    "status": 0,
-    "scale": 0,
-    "metadata": 0
-  },
-  "historySummary": {
-    "total": 61,
-    "new": 40,
-    "removed": 1,
     "fee": 1,
     "benchmark": 1,
     "status": 0,
+    "scale": 0,
+    "metadata": 1
+  },
+  "historySummary": {
+    "total": 64,
+    "new": 40,
+    "removed": 1,
+    "fee": 2,
+    "benchmark": 2,
+    "status": 0,
     "scale": 18,
-    "metadata": 0
+    "metadata": 1
   },
   "events": [
+    {
+      "id": "c135cf69d2bb4f6d",
+      "type": "name_changed",
+      "category": "metadata",
+      "severity": "watch",
+      "detectedAt": "2026-12-21T21:59:28.793Z",
+      "stockCode": "3029",
+      "name": "Global X Hang Seng Index ETF",
+      "issuer": "Global X Hong Kong",
+      "summary": "基金名称发生变化",
+      "before": "Global X Hang Seng ESG ETF",
+      "after": "Global X Hang Seng Index ETF",
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-index-etf/"
+    },
+    {
+      "id": "7fb2b9761f1eebe1",
+      "type": "benchmark_changed",
+      "category": "benchmark",
+      "severity": "watch",
+      "detectedAt": "2026-12-21T21:59:28.793Z",
+      "stockCode": "3029",
+      "name": "Global X Hang Seng Index ETF",
+      "issuer": "Global X Hong Kong",
+      "summary": "追踪指数／基准发生变化",
+      "before": "HSI ESG Enhanced Index 2",
+      "after": "Hang Seng Index 2",
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-index-etf/"
+    },
+    {
+      "id": "2d0a08aa857e6f3a",
+      "type": "fee_changed",
+      "category": "fee",
+      "severity": "high",
+      "detectedAt": "2026-12-21T21:59:28.793Z",
+      "stockCode": "3029",
+      "name": "Global X Hang Seng Index ETF",
+      "issuer": "Global X Hong Kong",
+      "summary": "管理费／持续费用发生变化",
+      "before": {
+        "managementFeePct": 0.29,
+        "ongoingChargesPct": 0.29
+      },
+      "after": {
+        "managementFeePct": null,
+        "ongoingChargesPct": 0.09
+      },
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-index-etf/"
+    },
     {
       "id": "7cbf70509e1b5664",
       "type": "aum_jump",

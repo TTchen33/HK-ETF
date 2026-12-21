@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T18:42:16.776Z",
+  "collectedAt": "2026-12-21T21:59:28.793Z",
   "source": "Value ETF public product pages",
   "collectionMode": "configured pilot list",
   "records": [
@@ -17,7 +17,7 @@
         "distributionDescription": null,
         "listingDate": null,
         "asOfDate": null,
-        "collectedAt": "2026-12-18T18:42:16.776Z",
+        "collectedAt": "2026-12-21T21:59:28.793Z",
         "productStructure": {
           "manager": null
         }
@@ -40,7 +40,7 @@
         "managementFeePct": null,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.valueetf.com.hk/eng/value-partners-hk-us-dividend-low-volatility-etf-3488.html",
-        "collectedAt": "2026-12-18T18:42:16.776Z"
+        "collectedAt": "2026-12-21T21:59:28.793Z"
       },
       "documents": [],
       "validation": {
