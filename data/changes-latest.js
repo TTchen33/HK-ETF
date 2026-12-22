@@ -1,19 +1,19 @@
 window.HK_ETF_CHANGES = {
   "schemaVersion": "catalog-change-radar-v1",
-  "generatedAt": "2026-12-21T21:59:30.033Z",
-  "previousCollectedAt": "2026-12-18T18:42:16.776Z",
-  "currentCollectedAt": "2026-12-21T21:59:28.793Z",
+  "generatedAt": "2026-12-22T20:17:05.577Z",
+  "previousCollectedAt": "2026-12-21T21:59:28.793Z",
+  "currentCollectedAt": "2026-12-22T20:17:03.912Z",
   "previousRecordCount": 50,
   "currentRecordCount": 50,
   "latestSummary": {
-    "total": 3,
+    "total": 0,
     "new": 0,
     "removed": 0,
-    "fee": 1,
-    "benchmark": 1,
+    "fee": 0,
+    "benchmark": 0,
     "status": 0,
     "scale": 0,
-    "metadata": 1
+    "metadata": 0
   },
   "historySummary": {
     "total": 64,
