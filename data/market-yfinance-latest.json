@@ -1,7 +1,7 @@
 {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-22T12:20:16.121224+00:00",
+  "fetchedAt": "2026-12-22T15:37:37.742907+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
@@ -21,8 +21,8 @@
       "open": 16.15,
       "high": 16.33,
       "low": 16.14,
-      "volume": 2342350,
-      "turnoverEstimate": 38103717.24,
+      "volume": 2288850,
+      "turnoverEstimate": 37231596.18,
       "asOf": "2026-12-22T16:05:00+08:00",
       "candles": [
         {
@@ -687,11 +687,11 @@
         }
       ],
       "flowProxy": {
-        "buyTurnover": 21003848.61,
-        "sellTurnover": 14315304.2,
-        "neutralTurnover": 2784564.43,
-        "netTurnover": 6688544.41,
-        "buyRatio": 59.47,
+        "buyTurnover": 19418198.55,
+        "sellTurnover": 14992929.2,
+        "neutralTurnover": 2820468.43,
+        "netTurnover": 4425269.35,
+        "buyRatio": 56.43,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
     },
@@ -709,8 +709,8 @@
       "open": 37.9,
       "high": 38.12,
       "low": 37.9,
-      "volume": 13900,
-      "turnoverEstimate": 529559.99,
+      "volume": 13100,
+      "turnoverEstimate": 498966,
       "asOf": "2026-12-22T15:30:00+08:00",
       "candles": [
         {
@@ -1375,11 +1375,11 @@
         }
       ],
       "flowProxy": {
-        "buyTurnover": 403879.99,
+        "buyTurnover": 373286,
         "sellTurnover": 30452,
         "neutralTurnover": 95228,
-        "netTurnover": 373427.99,
-        "buyRatio": 92.99,
+        "netTurnover": 342834,
+        "buyRatio": 92.46,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
     },
@@ -1398,7 +1398,7 @@
       "high": 84.34,
       "low": 83.7,
       "volume": 203,
-      "turnoverEstimate": 16991.1,
+      "turnoverEstimate": 17030.1,
       "asOf": "2026-12-22T13:50:00+08:00",
       "candles": [
         {
@@ -2064,10 +2064,10 @@
       ],
       "flowProxy": {
         "buyTurnover": 0,
-        "sellTurnover": 0,
-        "neutralTurnover": 16991.1,
-        "netTurnover": 0,
-        "buyRatio": null,
+        "sellTurnover": 12594,
+        "neutralTurnover": 4436.1,
+        "netTurnover": -12594,
+        "buyRatio": 0,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
     },
@@ -2085,8 +2085,8 @@
       "open": 72,
       "high": 72.08,
       "low": 71.2,
-      "volume": 8700,
-      "turnoverEstimate": 624563.01,
+      "volume": 5350,
+      "turnoverEstimate": 383688,
       "asOf": "2026-12-22T16:05:00+08:00",
       "candles": [
         {
@@ -2751,11 +2751,11 @@
         }
       ],
       "flowProxy": {
-        "buyTurnover": 14408,
-        "sellTurnover": 64386,
-        "neutralTurnover": 545769.01,
-        "netTurnover": -49978,
-        "buyRatio": 18.29,
+        "buyTurnover": 7204,
+        "sellTurnover": 46551,
+        "neutralTurnover": 329933,
+        "netTurnover": -39347,
+        "buyRatio": 13.4,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
     },
@@ -2773,8 +2773,8 @@
       "open": 44.96,
       "high": 44.96,
       "low": 43.92,
-      "volume": 6950,
-      "turnoverEstimate": 307998,
+      "volume": 13150,
+      "turnoverEstimate": 581438.01,
       "asOf": "2026-12-22T14:30:00+08:00",
       "candles": [
         {
@@ -3439,11 +3439,11 @@
         }
       ],
       "flowProxy": {
-        "buyTurnover": 299162,
-        "sellTurnover": 8836,
+        "buyTurnover": 299430,
+        "sellTurnover": 282008.01,
         "neutralTurnover": 0,
-        "netTurnover": 290326,
-        "buyRatio": 97.13,
+        "netTurnover": 17422,
+        "buyRatio": 51.5,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
     },
@@ -3460,9 +3460,9 @@
       "changePct": 4.2283,
       "open": 123.45,
       "high": 123.45,
-      "low": 123.25,
-      "volume": 500,
-      "turnoverEstimate": 61625,
+      "low": 123.2,
+      "volume": 0,
+      "turnoverEstimate": 0,
       "asOf": "2026-12-22T13:45:00+08:00",
       "candles": [
         {
@@ -4128,10 +4128,10 @@
       ],
       "flowProxy": {
         "buyTurnover": 0,
-        "sellTurnover": 61625,
+        "sellTurnover": 0,
         "neutralTurnover": 0,
-        "netTurnover": -61625,
-        "buyRatio": 0,
+        "netTurnover": 0,
+        "buyRatio": null,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
     },
@@ -6213,8 +6213,8 @@
       "open": 138.5,
       "high": 138.5,
       "low": 133.2,
-      "volume": 48350,
-      "turnoverEstimate": 6516892.63,
+      "volume": 45525,
+      "turnoverEstimate": 6130882.62,
       "asOf": "2026-12-22T15:55:00+08:00",
       "candles": [
         {
@@ -6879,11 +6879,11 @@
         }
       ],
       "flowProxy": {
-        "buyTurnover": 1660072.55,
-        "sellTurnover": 4528677.58,
+        "buyTurnover": 1208527.53,
+        "sellTurnover": 4594212.58,
         "neutralTurnover": 328142.5,
-        "netTurnover": -2868605.04,
-        "buyRatio": 26.82,
+        "netTurnover": -3385685.05,
+        "buyRatio": 20.83,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
     },
@@ -6901,8 +6901,8 @@
       "open": 77.5,
       "high": 77.66,
       "low": 73.58,
-      "volume": 6352,
-      "turnoverEstimate": 472543.55,
+      "volume": 6262,
+      "turnoverEstimate": 465624.31,
       "asOf": "2026-12-22T15:40:00+08:00",
       "candles": [
         {
@@ -7567,11 +7567,11 @@
         }
       ],
       "flowProxy": {
-        "buyTurnover": 6032,
-        "sellTurnover": 354889.03,
-        "neutralTurnover": 111622.52,
-        "netTurnover": -348857.03,
-        "buyRatio": 1.67,
+        "buyTurnover": 7540,
+        "sellTurnover": 346614.79,
+        "neutralTurnover": 111469.52,
+        "netTurnover": -339074.79,
+        "buyRatio": 2.13,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
     }
@@ -7942,7 +7942,7 @@
         },
         {
           "date": "2026-12-22",
-          "close": 7.8333
+          "close": 7.8339
         }
       ]
     },
@@ -8310,7 +8310,7 @@
         },
         {
           "date": "2026-12-22",
-          "close": 1.1673
+          "close": 1.1671
         }
       ]
     }
