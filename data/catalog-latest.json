@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T19:49:29.295Z",
+  "collectedAt": "2026-12-24T19:50:50.391Z",
   "source": "Issuer public product pages",
   "collectionMode": "multi-issuer configured catalog",
   "records": [
@@ -17,7 +17,7 @@
         "distributionDescription": null,
         "listingDate": null,
         "asOfDate": null,
-        "collectedAt": "2026-12-23T19:49:29.295Z",
+        "collectedAt": "2026-12-24T19:50:50.391Z",
         "productStructure": {
           "manager": null
         }
@@ -40,7 +40,7 @@
         "managementFeePct": null,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.valueetf.com.hk/eng/value-partners-hk-us-dividend-low-volatility-etf-3488.html",
-        "collectedAt": "2026-12-23T19:49:29.295Z"
+        "collectedAt": "2026-12-24T19:50:50.391Z"
       },
       "documents": [],
       "validation": {
@@ -65,8 +65,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2020-01-17",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -77,16 +77,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 32.75,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 32.94,
         "navCurrency": "RMB",
-        "totalNav": 160552341.28,
+        "totalNav": 161546026.93,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 4200000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-consumer-brand-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -112,8 +112,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2020-08-07",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -124,16 +124,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 40.5,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 39.61,
         "navCurrency": "RMB",
-        "totalNav": 652442482.01,
+        "totalNav": 638298482.73,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 13800000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-china-robotics-ai-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -159,8 +159,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2020-01-17",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -171,16 +171,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 71.93,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 70.73,
         "navCurrency": "RMB",
-        "totalNav": 344253398.14,
+        "totalNav": 338615062.9,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 4100000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-clean-energy-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -206,8 +206,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion.*",
         "listingDate": "2023-11-20",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -218,16 +218,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 53.75,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 51.94,
         "navCurrency": "RMB",
-        "totalNav": 24453013.17,
+        "totalNav": 23638432.63,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 389750,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-little-giant-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -253,8 +253,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2019-07-25",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -265,16 +265,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 61.1,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 60.79,
         "navCurrency": "RMB",
-        "totalNav": 656155848.98,
+        "totalNav": 653003066.16,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 9200000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-biotech-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -300,8 +300,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2019-07-25",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -312,16 +312,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 37.97,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 38.03,
         "navCurrency": "RMB",
-        "totalNav": 135168960.7,
+        "totalNav": 135442306.84,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 3050000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-cloud-computing-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -347,8 +347,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2023-03-30",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -359,16 +359,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 4.39,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 4.44,
         "navCurrency": "HKD",
-        "totalNav": 1814360744.07,
+        "totalNav": 1838332747.2,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 413600000,
         "managementFeePct": 0.45,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-tech-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -394,8 +394,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2023-08-04",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -406,16 +406,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 35.46,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 35.22,
         "navCurrency": "RMB",
-        "totalNav": 12416848.85,
+        "totalNav": 12335627.72,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 300000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-medtech-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -441,8 +441,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2020-01-17",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -453,16 +453,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 65.02,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 64.53,
         "navCurrency": "RMB",
-        "totalNav": 671655531.17,
+        "totalNav": 666774998.11,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 8850000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-electric-vehicle-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -488,8 +488,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2022-03-21",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -500,16 +500,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 15.67,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 15.7,
         "navCurrency": "USD",
-        "totalNav": 61360520.64,
+        "totalNav": 61507574.38,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 500000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/ai-and-innovative-technology-active-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -535,8 +535,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2026-09-15",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -547,16 +547,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
+        "asOfDate": "2026-12-23",
         "navPerShare": 0.69,
         "navCurrency": "USD",
-        "totalNav": 207927529.11,
+        "totalNav": 209449340.53,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 38500000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/copper-miners-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [],
       "validation": {
@@ -577,8 +577,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2022-03-21",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -589,16 +589,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 4.36,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 4.44,
         "navCurrency": "HKD",
-        "totalNav": 15282327.87,
+        "totalNav": 15535175.81,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 3000000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.09,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-index-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -624,8 +624,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2013-06-17",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -636,16 +636,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 29.59,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 30,
         "navCurrency": "HKD",
-        "totalNav": 307738108.18,
+        "totalNav": 311950410.59,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 10400000,
         "managementFeePct": 0.18,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/msci-china-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -671,8 +671,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2022-10-19",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -683,16 +683,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 52.79,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 52.8,
         "navCurrency": "RMB",
-        "totalNav": 17561648,
+        "totalNav": 17569897.33,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 285000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.3,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/ftse-china-policy-bank-bond-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -718,8 +718,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2021-03-11",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -730,16 +730,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 39.24,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 39.37,
         "navCurrency": "RMB",
-        "totalNav": 25193361.71,
+        "totalNav": 25280996.77,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 550000,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-global-leaders-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -765,8 +765,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Semi-annually at the Manager’s discretion (March and September) *",
         "listingDate": "2022-08-19",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -777,16 +777,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
+        "asOfDate": "2026-12-23",
         "navPerShare": 7.24,
         "navCurrency": "USD",
-        "totalNav": 38305047.8,
+        "totalNav": 38319843.82,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 675000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.4,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/bloomberg-msci-asia-ex-japan-green-bond-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -812,8 +812,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "prospectus for further details.\"> Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2025-06-09",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -824,16 +824,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 8.82,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 8.79,
         "navCurrency": "USD",
-        "totalNav": 541932668.01,
+        "totalNav": 539894545.45,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 7840000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.18,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/msci-asia-pacific-ex-japan-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -859,8 +859,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Monthly at the Manager’s discretion.*",
         "listingDate": "2023-10-12",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -871,16 +871,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
+        "asOfDate": "2026-12-23",
         "navPerShare": 7.07,
         "navCurrency": "USD",
-        "totalNav": 75615548.55,
+        "totalNav": 75640905.46,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 1365000,
         "managementFeePct": 0.35,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/asia-usd-investment-grade-bond-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -906,8 +906,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2024-11-26",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -918,16 +918,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 6.68,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 6.72,
         "navCurrency": "USD",
-        "totalNav": 75379859.9,
+        "totalNav": 75956912.97,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 1441428,
         "managementFeePct": null,
         "ongoingChargesPct": 0.9,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/india-sector-leader-active-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -953,8 +953,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2016-06-16",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -965,16 +965,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 9.12,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 8.79,
         "navCurrency": "HKD",
-        "totalNav": 72944327.23,
+        "totalNav": 70318725.4,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 8000000,
         "managementFeePct": 0.75,
         "ongoingChargesPct": 2.42,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/sp-crude-oil-futures-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1000,8 +1000,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2024-11-26",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1012,16 +1012,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 9.29,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 9.08,
         "navCurrency": "USD",
-        "totalNav": 3015389.12,
+        "totalNav": 2949216.15,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 41428,
         "managementFeePct": null,
         "ongoingChargesPct": 0.9,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/emerging-markets-asia-active-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1047,8 +1047,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2013-06-17",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1059,16 +1059,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 29.29,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 29.52,
         "navCurrency": "HKD",
-        "totalNav": 6444464591.84,
+        "totalNav": 6493641182.89,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 220000000,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-high-dividend-yield-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1094,8 +1094,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2022-07-27",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1106,16 +1106,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 12.02,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 12.1,
         "navCurrency": "USD",
-        "totalNav": 70625549.01,
+        "totalNav": 71132669.64,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 750000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/asia-pacific-high-dividend-yield-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1141,8 +1141,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2021-07-23",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1153,16 +1153,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 114.9,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 112.51,
         "navCurrency": "RMB",
-        "totalNav": 1656397286.45,
+        "totalNav": 1622343702.72,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 12350000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/asia-semiconductor-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1188,8 +1188,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2023-06-29",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1200,16 +1200,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 146.41,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 146.42,
         "navCurrency": "USD",
-        "totalNav": 1542604526.11,
+        "totalNav": 1562744691.7,
         "totalNavCurrency": "HKD",
-        "outstandingUnits": 1345000,
+        "outstandingUnits": 1362000,
         "managementFeePct": 0.05,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/usd-money-market-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1235,8 +1235,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2022-03-21",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1247,16 +1247,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 9.07,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 9.1,
         "navCurrency": "USD",
-        "totalNav": 7105258.4,
+        "totalNav": 7129051.44,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 100000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/ev-and-humanoid-robot-active-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1282,8 +1282,8 @@
         "baseCurrency": null,
         "distributionDescription": "Annually (usually in May of each year) at the Manager’s discretion.*",
         "listingDate": "2023-11-24",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1294,16 +1294,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 88.07,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 87.62,
         "navCurrency": "HKD",
-        "totalNav": 25092950.77,
+        "totalNav": 25013860.24,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 275000,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/japan-global-leaders-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1329,8 +1329,8 @@
         "baseCurrency": null,
         "distributionDescription": null,
         "listingDate": "2024-03-19",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1341,16 +1341,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
+        "asOfDate": "2026-12-23",
         "navPerShare": null,
         "navCurrency": null,
-        "totalNav": 7438469.79,
+        "totalNav": 7499507.87,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 125000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/kpop-and-culture-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1378,8 +1378,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2024-03-19",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1390,16 +1390,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 50.38,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 50.36,
         "navCurrency": "HKD",
-        "totalNav": 9306930.34,
+        "totalNav": 9304113.49,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 184750,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/india-top-10-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1425,8 +1425,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2021-12-10",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1437,16 +1437,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 3.88,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 3.93,
         "navCurrency": "USD",
-        "totalNav": 9119371.08,
+        "totalNav": 9241212.48,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 300000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/innovative-finance-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1472,8 +1472,8 @@
         "baseCurrency": "RMB",
         "distributionDescription": null,
         "listingDate": "2020-08-07",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1484,16 +1484,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 54.07,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 52.59,
         "navCurrency": "RMB",
-        "totalNav": 2237462801.48,
+        "totalNav": 2176685208.79,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 35450000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-china-semiconductor-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1519,8 +1519,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "prospectus for further details. \"> Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2025-02-10",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1531,16 +1531,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 10.3,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 10.41,
         "navCurrency": "USD",
-        "totalNav": 13838121.61,
+        "totalNav": 13983527.89,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 171429,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-ai-infrastructure-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1566,8 +1566,8 @@
         "baseCurrency": "USD",
         "distributionDescription": "prospectus for further details.\"> Annually (usually in May of each year) at the Manager’s discretion. *",
         "listingDate": "2025-01-10",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1578,16 +1578,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 7.6,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 7.7,
         "navCurrency": "USD",
-        "totalNav": 14879584.51,
+        "totalNav": 15091317.04,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 250000,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/g2-tech-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1613,8 +1613,8 @@
         "baseCurrency": null,
         "distributionDescription": null,
         "listingDate": "2026-09-15",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1625,16 +1625,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
+        "asOfDate": "2026-12-23",
         "navPerShare": null,
         "navCurrency": null,
-        "totalNav": 85293738.19,
+        "totalNav": 86046154.6,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 13500000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.49,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/kospi-200-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [],
       "validation": {
@@ -1657,8 +1657,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2025-08-29",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1669,16 +1669,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 9.42,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 9.5,
         "navCurrency": "USD",
-        "totalNav": 409682105.77,
+        "totalNav": 413223432.9,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 5550000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/sp-500-covered-call-active-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1704,8 +1704,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2024-02-29",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1716,16 +1716,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 7.4,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 7.46,
         "navCurrency": "HKD",
-        "totalNav": 18832991942.89,
+        "totalNav": 18995751494.28,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 2544800000,
         "managementFeePct": 0.75,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hscei-covered-call-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1751,8 +1751,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2025-03-13",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1763,16 +1763,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 5.48,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 5.53,
         "navCurrency": "HKD",
-        "totalNav": 3837558972.84,
+        "totalNav": 3870846076.55,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 700400000,
         "managementFeePct": 0.75,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-tech-covered-call-active-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1798,8 +1798,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": null,
         "listingDate": "2024-02-29",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1810,16 +1810,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 7.97,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 8.01,
         "navCurrency": "HKD",
-        "totalNav": 3019892404.25,
+        "totalNav": 3033564681.45,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 378800000,
         "managementFeePct": 0.75,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1845,8 +1845,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2023-11-24",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1857,16 +1857,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 12.26,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 12.35,
         "navCurrency": "USD",
-        "totalNav": 15861336.85,
+        "totalNav": 15990016.47,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 165200,
         "managementFeePct": 0.68,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/innovative-bluechip-top-10-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1892,8 +1892,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "Annually at the Manager’s discretion",
         "listingDate": "2026-03-30",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1904,16 +1904,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 10.98,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 11.11,
         "navCurrency": "HKD",
-        "totalNav": 830999283.28,
+        "totalNav": 840836663.91,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 75700000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-life-franklin-hk-us-equity-select-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [],
       "validation": {
@@ -1934,8 +1934,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2024-12-13",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1946,16 +1946,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
+        "asOfDate": "2026-12-23",
         "navPerShare": 7,
         "navCurrency": "USD",
-        "totalNav": 492970179.33,
+        "totalNav": 501398919.72,
         "totalNavCurrency": "HKD",
-        "outstandingUnits": 8985000,
+        "outstandingUnits": 9135000,
         "managementFeePct": 0.06,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-us-treasury-0-3-month-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -1981,8 +1981,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "prospectus for further details.\"> Annually (usually in May of each year) at the Manager’s discretion.",
         "listingDate": "2025-07-09",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -1993,16 +1993,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 73.79,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 72.61,
         "navCurrency": "HKD",
-        "totalNav": 158650452.37,
+        "totalNav": 156120572.97,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 2150000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.68,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/china-core-tech-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -2028,8 +2028,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2024-07-11",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2040,16 +2040,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
+        "asOfDate": "2026-12-23",
         "navPerShare": 6.87,
         "navCurrency": "USD",
-        "totalNav": 382069552.68,
+        "totalNav": 382143312.81,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 7095000,
         "managementFeePct": 0.3,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/global-x-us-treasury-3-5-year-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -2075,8 +2075,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2025-09-30",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2087,16 +2087,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 9.14,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 9.26,
         "navCurrency": "USD",
-        "totalNav": 565782193,
+        "totalNav": 573152445.29,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 7900000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/nasdaq-100-covered-call-active-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -2122,8 +2122,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "prospectus for further details. \"> Annually (usually in May of each year) at the Manager’s discretion.",
         "listingDate": "2025-03-28",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2134,16 +2134,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 71.85,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 71.48,
         "navCurrency": "HKD",
-        "totalNav": 2799337075.83,
+        "totalNav": 2784881294.05,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 38960000,
         "managementFeePct": 0.15,
         "ongoingChargesPct": 0.15,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/ftse-greater-china-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [
         {
@@ -2169,8 +2169,8 @@
         "baseCurrency": "USD",
         "distributionDescription": null,
         "listingDate": "2026-05-15",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2181,16 +2181,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 7.33,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 7.36,
         "navCurrency": "USD",
-        "totalNav": 86128280.66,
+        "totalNav": 86493276.29,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 1500000,
         "managementFeePct": 0.75,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/gold-covered-call-active-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [],
       "validation": {
@@ -2211,8 +2211,8 @@
         "baseCurrency": "HKD",
         "distributionDescription": "Monthly at the Manager’s discretion (Dividend rate is not guaranteed, distributions may be made out of capital#)",
         "listingDate": "2026-08-20",
-        "asOfDate": "2026-12-22",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "asOfDate": "2026-12-23",
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2223,16 +2223,16 @@
         "status": "active_unverified"
       },
       "snapshot": {
-        "asOfDate": "2026-12-22",
-        "navPerShare": 7.72,
+        "asOfDate": "2026-12-23",
+        "navPerShare": 7.75,
         "navCurrency": "HKD",
-        "totalNav": 314565853.96,
+        "totalNav": 315868125.79,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 40750000,
         "managementFeePct": null,
         "ongoingChargesPct": 0.75,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/hang-seng-high-dividend-yield-enhanced-income-etf/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [],
       "validation": {
@@ -2254,7 +2254,7 @@
         "distributionDescription": null,
         "listingDate": "2026-12-11",
         "asOfDate": null,
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2268,13 +2268,13 @@
         "asOfDate": null,
         "navPerShare": null,
         "navCurrency": null,
-        "totalNav": 71965080.18,
+        "totalNav": 72869539.9,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 2125000,
         "managementFeePct": null,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/kospi-200-daily-2x-leveraged-product/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [],
       "validation": {
@@ -2299,7 +2299,7 @@
         "distributionDescription": null,
         "listingDate": "2026-12-11",
         "asOfDate": null,
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "listingCounter": {
         "exchange": "HKEX",
@@ -2313,13 +2313,13 @@
         "asOfDate": null,
         "navPerShare": null,
         "navCurrency": null,
-        "totalNav": 76165788.48,
+        "totalNav": 75280003.01,
         "totalNavCurrency": "HKD",
         "outstandingUnits": 2125000,
         "managementFeePct": null,
         "ongoingChargesPct": null,
         "sourceUrl": "https://www.globalxetfs.com.hk/funds/kospi-200-daily-2x-inverse-product/",
-        "collectedAt": "2026-12-23T19:48:19.789Z"
+        "collectedAt": "2026-12-24T19:49:14.389Z"
       },
       "documents": [],
       "validation": {
