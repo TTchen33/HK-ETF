@@ -1,7 +1,7 @@
 window.HK_ETF_MARKET = {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-24T19:50:55.754752+00:00",
+  "fetchedAt": "2026-12-25T07:57:41.934630+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
@@ -7585,10 +7585,6 @@ window.HK_ETF_MARKET = {
       "quoteCurrency": "HKD",
       "rates": [
         {
-          "date": "2026-08-21",
-          "close": 7.84347
-        },
-        {
           "date": "2026-08-24",
           "close": 7.8392
         },
@@ -7942,7 +7938,11 @@ window.HK_ETF_MARKET = {
         },
         {
           "date": "2026-12-24",
-          "close": 7.83842
+          "close": 7.8361
+        },
+        {
+          "date": "2026-12-25",
+          "close": 7.8378
         }
       ]
     },
@@ -7952,10 +7952,6 @@ window.HK_ETF_MARKET = {
       "baseCurrency": "RMB",
       "quoteCurrency": "HKD",
       "rates": [
-        {
-          "date": "2026-08-21",
-          "close": 1.166555
-        },
         {
           "date": "2026-08-24",
           "close": 1.166317
@@ -8310,6 +8306,10 @@ window.HK_ETF_MARKET = {
         },
         {
           "date": "2026-12-24",
+          "close": 1.168362
+        },
+        {
+          "date": "2026-12-25",
           "close": 1.1723
         }
       ]
