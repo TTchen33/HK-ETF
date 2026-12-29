@@ -1,7 +1,7 @@
 window.HK_ETF_MARKET = {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-29T08:44:06.788182+00:00",
+  "fetchedAt": "2026-12-29T08:55:44.247382+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
@@ -6894,15 +6894,15 @@ window.HK_ETF_MARKET = {
       "status": "ok",
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
-      "lastPrice": 71.44,
+      "lastPrice": 71.16,
       "previousClose": 72.48,
-      "change": -1.04,
-      "changePct": -1.4349,
+      "change": -1.32,
+      "changePct": -1.8212,
       "open": 70,
       "high": 72.12,
       "low": 70,
-      "volume": 10759,
-      "turnoverEstimate": 771180.45,
+      "volume": 10762,
+      "turnoverEstimate": 771392.53,
       "asOf": "2026-12-29T15:55:00+08:00",
       "candles": [
         {
@@ -7568,9 +7568,9 @@ window.HK_ETF_MARKET = {
       ],
       "flowProxy": {
         "buyTurnover": 646.74,
-        "sellTurnover": 441882.74,
-        "neutralTurnover": 328650.97,
-        "netTurnover": -441236,
+        "sellTurnover": 442452.02,
+        "neutralTurnover": 328293.77,
+        "netTurnover": -441805.28,
         "buyRatio": 0.15,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
@@ -7942,7 +7942,7 @@ window.HK_ETF_MARKET = {
         },
         {
           "date": "2026-12-29",
-          "close": 7.83722
+          "close": 7.83743
         }
       ]
     },
