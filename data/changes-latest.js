@@ -1,31 +1,52 @@
 window.HK_ETF_CHANGES = {
   "schemaVersion": "catalog-change-radar-v1",
-  "generatedAt": "2026-12-29T21:06:33.217Z",
-  "previousCollectedAt": "2026-12-28T23:42:37.135Z",
-  "currentCollectedAt": "2026-12-29T21:06:31.746Z",
+  "generatedAt": "2026-12-30T20:36:28.150Z",
+  "previousCollectedAt": "2026-12-29T21:06:31.746Z",
+  "currentCollectedAt": "2026-12-30T20:36:26.980Z",
   "previousRecordCount": 50,
   "currentRecordCount": 50,
   "latestSummary": {
-    "total": 0,
+    "total": 1,
     "new": 0,
     "removed": 0,
     "fee": 0,
     "benchmark": 0,
     "status": 0,
-    "scale": 0,
+    "scale": 1,
     "metadata": 0
   },
   "historySummary": {
-    "total": 64,
+    "total": 65,
     "new": 40,
     "removed": 1,
     "fee": 2,
     "benchmark": 2,
     "status": 0,
-    "scale": 18,
+    "scale": 19,
     "metadata": 1
   },
   "events": [
+    {
+      "id": "8db20a4f80caae8c",
+      "type": "aum_jump",
+      "category": "scale",
+      "severity": "high",
+      "detectedAt": "2026-12-30T20:36:26.980Z",
+      "stockCode": "3006",
+      "name": "Global X AI & Innovative Technology Active ETF",
+      "issuer": "Global X Hong Kong",
+      "summary": "基金规模较上一版本减少 80.0%",
+      "before": {
+        "value": 61716429.22,
+        "currency": "HKD"
+      },
+      "after": {
+        "value": 12353697.72,
+        "currency": "HKD",
+        "changePct": -79.98
+      },
+      "sourceUrl": "https://www.globalxetfs.com.hk/funds/ai-and-innovative-technology-active-etf/"
+    },
     {
       "id": "c135cf69d2bb4f6d",
       "type": "name_changed",
