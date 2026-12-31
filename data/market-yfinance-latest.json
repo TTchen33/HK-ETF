@@ -1,11 +1,11 @@
 {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-31T12:48:53.315223+00:00",
+  "fetchedAt": "2026-12-31T16:02:59.450627+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
-  "recordsFresh": 10,
+  "recordsFresh": 11,
   "records": [
     {
       "stockCode": "03488",
@@ -15,9 +15,9 @@
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 16.75,
-      "previousClose": 16.8,
-      "change": -0.05,
-      "changePct": -0.2976,
+      "previousClose": 16.69,
+      "change": 0.06,
+      "changePct": 0.3595,
       "open": 16.79,
       "high": 16.79,
       "low": 16.69,
@@ -25,6 +25,16 @@
       "turnoverEstimate": 8807054,
       "asOf": "2026-12-31T11:40:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-24",
+          "open": 15.86,
+          "high": 15.88,
+          "low": 15.83,
+          "close": 15.84,
+          "volume": 13700,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-25",
           "open": 15.8,
@@ -62,7 +72,7 @@
           "low": 15.8,
           "close": 15.8,
           "volume": 600,
-          "ma5": null,
+          "ma5": 15.814,
           "ma20": null
         },
         {
@@ -213,7 +223,7 @@
           "close": 15.75,
           "volume": 0,
           "ma5": 15.848,
-          "ma20": null
+          "ma20": 15.8245
         },
         {
           "date": "2026-10-26",
@@ -674,16 +684,6 @@
           "volume": 557500,
           "ma5": 16.598,
           "ma20": 16.2925
-        },
-        {
-          "date": "2026-12-31",
-          "open": 16.8,
-          "high": 16.79,
-          "low": 16.69,
-          "close": 16.75,
-          "volume": 526800,
-          "ma5": 16.67,
-          "ma20": 16.311
         }
       ],
       "flowProxy": {
@@ -703,9 +703,9 @@
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 38.7,
-      "previousClose": 38.68,
-      "change": 0.02,
-      "changePct": 0.0517,
+      "previousClose": 38.16,
+      "change": 0.54,
+      "changePct": 1.4151,
       "open": 38.78,
       "high": 38.78,
       "low": 38.7,
@@ -713,6 +713,16 @@
       "turnoverEstimate": 139320,
       "asOf": "2026-12-31T09:50:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-24",
+          "open": 37,
+          "high": 37.08,
+          "low": 37,
+          "close": 37.08,
+          "volume": 150,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-25",
           "open": 36.88,
@@ -750,7 +760,7 @@
           "low": 36.5,
           "close": 36.5,
           "volume": 0,
-          "ma5": null,
+          "ma5": 36.684,
           "ma20": null
         },
         {
@@ -901,7 +911,7 @@
           "close": 36.98,
           "volume": 4313,
           "ma5": 36.952,
-          "ma20": null
+          "ma20": 36.617
         },
         {
           "date": "2026-10-26",
@@ -1362,16 +1372,6 @@
           "volume": 2100,
           "ma5": 38.244,
           "ma20": 38.029
-        },
-        {
-          "date": "2026-12-31",
-          "open": 38.78,
-          "high": 38.78,
-          "low": 38.7,
-          "close": 38.7,
-          "volume": 5700,
-          "ma5": 38.324,
-          "ma20": 38.059
         }
       ],
       "flowProxy": {
@@ -1391,9 +1391,9 @@
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 82.02,
-      "previousClose": 81.08,
-      "change": 0.94,
-      "changePct": 1.1593,
+      "previousClose": 80.7,
+      "change": 1.32,
+      "changePct": 1.6357,
       "open": 81.58,
       "high": 82.02,
       "low": 81.58,
@@ -1401,6 +1401,16 @@
       "turnoverEstimate": 0,
       "asOf": "2026-12-31T09:35:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-24",
+          "open": 97.14,
+          "high": 97.14,
+          "low": 96.02,
+          "close": 96.12,
+          "volume": 16900,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-25",
           "open": 95.58,
@@ -1438,7 +1448,7 @@
           "low": 95,
           "close": 95.5,
           "volume": 450,
-          "ma5": null,
+          "ma5": 95.076,
           "ma20": null
         },
         {
@@ -1589,7 +1599,7 @@
           "close": 89.94,
           "volume": 38478,
           "ma5": 89.948,
-          "ma20": null
+          "ma20": 93.012
         },
         {
           "date": "2026-10-26",
@@ -2050,16 +2060,6 @@
           "volume": 0,
           "ma5": 81.616,
           "ma20": 84.565
-        },
-        {
-          "date": "2026-12-31",
-          "open": 81.58,
-          "high": 81.58,
-          "low": 81.58,
-          "close": 82.02,
-          "volume": 300,
-          "ma5": 81.54,
-          "ma20": 84.264
         }
       ],
       "flowProxy": {
@@ -2079,9 +2079,9 @@
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 71.7,
-      "previousClose": 70.6,
-      "change": 1.1,
-      "changePct": 1.5581,
+      "previousClose": 69.92,
+      "change": 1.78,
+      "changePct": 2.5458,
       "open": 70.84,
       "high": 71.74,
       "low": 70.56,
@@ -2089,6 +2089,16 @@
       "turnoverEstimate": 1398706.97,
       "asOf": "2026-12-31T11:55:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-24",
+          "open": 76,
+          "high": 76,
+          "low": 74.6,
+          "close": 74.72,
+          "volume": 13600,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-25",
           "open": 74.46,
@@ -2126,7 +2136,7 @@
           "low": 75.82,
           "close": 77.98,
           "volume": 49702,
-          "ma5": null,
+          "ma5": 75.348,
           "ma20": null
         },
         {
@@ -2277,7 +2287,7 @@
           "close": 68.98,
           "volume": 35300,
           "ma5": 69.504,
-          "ma20": null
+          "ma20": 73.272
         },
         {
           "date": "2026-10-26",
@@ -2738,16 +2748,6 @@
           "volume": 7750,
           "ma5": 70.32,
           "ma20": 70.489
-        },
-        {
-          "date": "2026-12-31",
-          "open": 70.84,
-          "high": 71.74,
-          "low": 70.56,
-          "close": 71.7,
-          "volume": 23850,
-          "ma5": 70.516,
-          "ma20": 70.578
         }
       ],
       "flowProxy": {
@@ -2767,9 +2767,9 @@
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 44.4,
-      "previousClose": 43.76,
-      "change": 0.64,
-      "changePct": 1.4625,
+      "previousClose": 43.78,
+      "change": 0.62,
+      "changePct": 1.4162,
       "open": 44.02,
       "high": 44.56,
       "low": 43.98,
@@ -2777,6 +2777,16 @@
       "turnoverEstimate": 86325,
       "asOf": "2026-12-31T11:35:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-24",
+          "open": 51.9,
+          "high": 52,
+          "low": 51.9,
+          "close": 51.98,
+          "volume": 2950,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-25",
           "open": 51.38,
@@ -2814,7 +2824,7 @@
           "low": 50.7,
           "close": 50.7,
           "volume": 650,
-          "ma5": null,
+          "ma5": 51.14,
           "ma20": null
         },
         {
@@ -2965,7 +2975,7 @@
           "close": 48.02,
           "volume": 11500,
           "ma5": 47.904,
-          "ma20": null
+          "ma20": 49.547
         },
         {
           "date": "2026-10-26",
@@ -3426,16 +3436,6 @@
           "volume": 0,
           "ma5": 44.048,
           "ma20": 43.995
-        },
-        {
-          "date": "2026-12-31",
-          "open": 44.02,
-          "high": 44.54,
-          "low": 44,
-          "close": 44.4,
-          "volume": 4250,
-          "ma5": 44.028,
-          "ma20": 44.037
         }
       ],
       "flowProxy": {
@@ -4831,9 +4831,9 @@
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 56.24,
-      "previousClose": 56.02,
-      "change": 0.22,
-      "changePct": 0.3927,
+      "previousClose": 55.98,
+      "change": 0.26,
+      "changePct": 0.4645,
       "open": 56.06,
       "high": 56.24,
       "low": 56.04,
@@ -4841,6 +4841,16 @@
       "turnoverEstimate": 230564.01,
       "asOf": "2026-12-31T11:55:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-24",
+          "open": 57.04,
+          "high": 57.06,
+          "low": 57.02,
+          "close": 57.02,
+          "volume": 22500,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-25",
           "open": 56.62,
@@ -4878,7 +4888,7 @@
           "low": 56.7,
           "close": 56.74,
           "volume": 16200,
-          "ma5": null,
+          "ma5": 56.62,
           "ma20": null
         },
         {
@@ -5029,7 +5039,7 @@
           "close": 56.9,
           "volume": 1750,
           "ma5": 56.844,
-          "ma20": null
+          "ma20": 56.727
         },
         {
           "date": "2026-10-26",
@@ -5490,16 +5500,6 @@
           "volume": 0,
           "ma5": 56.268,
           "ma20": 56.241
-        },
-        {
-          "date": "2026-12-31",
-          "open": 56.06,
-          "high": 56.24,
-          "low": 56.04,
-          "close": 56.24,
-          "volume": 4150,
-          "ma5": 56.236,
-          "ma20": 56.248
         }
       ],
       "flowProxy": {
@@ -5519,9 +5519,9 @@
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 96.6,
-      "previousClose": 96.9,
-      "change": -0.3,
-      "changePct": -0.3096,
+      "previousClose": 95.58,
+      "change": 1.02,
+      "changePct": 1.0672,
       "open": 96.86,
       "high": 96.86,
       "low": 96.6,
@@ -5529,6 +5529,16 @@
       "turnoverEstimate": 0,
       "asOf": "2026-12-31T10:45:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-24",
+          "open": 104.25,
+          "high": 104.4,
+          "low": 103.5,
+          "close": 104,
+          "volume": 2275,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-25",
           "open": 103.4,
@@ -5566,7 +5576,7 @@
           "low": 103,
           "close": 103.4,
           "volume": 1975,
-          "ma5": null,
+          "ma5": 103.68,
           "ma20": null
         },
         {
@@ -5717,7 +5727,7 @@
           "close": 100,
           "volume": 2900,
           "ma5": 102.03,
-          "ma20": null
+          "ma20": 102.72
         },
         {
           "date": "2026-10-26",
@@ -6178,16 +6188,6 @@
           "volume": 1225,
           "ma5": 95.6,
           "ma20": 93.116
-        },
-        {
-          "date": "2026-12-31",
-          "open": 96.86,
-          "high": 96.86,
-          "low": 96.86,
-          "close": 96.6,
-          "volume": 200,
-          "ma5": 95.784,
-          "ma20": 93.226
         }
       ],
       "flowProxy": {
@@ -6868,14 +6868,14 @@
           "ma20": 136.8575
         },
         {
-          "date": "2026-12-31",
-          "open": 131.35,
-          "high": 131.35,
-          "low": 129.5,
-          "close": 130.35,
-          "volume": 22000,
-          "ma5": 131.4,
-          "ma20": 136.2
+          "date": "2026-12-30",
+          "open": 130.55,
+          "high": 131.45,
+          "low": 130.1,
+          "close": 131.1,
+          "volume": 19400,
+          "ma5": 131.55,
+          "ma20": 136.2375
         }
       ],
       "flowProxy": {
@@ -6885,9 +6885,7 @@
         "netTurnover": 2346086.24,
         "buyRatio": 96.87,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
-      },
-      "stale": true,
-      "refreshError": "No daily price history returned"
+      }
     },
     {
       "stockCode": "3448",
@@ -6897,9 +6895,9 @@
       "currency": "HKD",
       "exchangeTimezone": "Asia/Hong_Kong",
       "lastPrice": 71.56,
-      "previousClose": 71.6,
-      "change": -0.04,
-      "changePct": -0.0559,
+      "previousClose": 71.16,
+      "change": 0.4,
+      "changePct": 0.5621,
       "open": 71.6,
       "high": 71.82,
       "low": 71.52,
@@ -6907,6 +6905,16 @@
       "turnoverEstimate": 218329.55,
       "asOf": "2026-12-31T09:30:00+08:00",
       "candles": [
+        {
+          "date": "2026-09-24",
+          "open": 112,
+          "high": 112,
+          "low": 110.75,
+          "close": 111.15,
+          "volume": 10460,
+          "ma5": null,
+          "ma20": null
+        },
         {
           "date": "2026-09-25",
           "open": 109.65,
@@ -6944,7 +6952,7 @@
           "low": 105.2,
           "close": 106,
           "volume": 4970,
-          "ma5": null,
+          "ma5": 107.89,
           "ma20": null
         },
         {
@@ -7095,7 +7103,7 @@
           "close": 86.02,
           "volume": 29399,
           "ma5": 88.34,
-          "ma20": null
+          "ma20": 99.4325
         },
         {
           "date": "2026-10-26",
@@ -7556,16 +7564,6 @@
           "volume": 111,
           "ma5": 71.512,
           "ma20": 76.148
-        },
-        {
-          "date": "2026-12-31",
-          "open": 71.6,
-          "high": 71.6,
-          "low": 71.54,
-          "close": 71.56,
-          "volume": 3162,
-          "ma5": 71.34,
-          "ma20": 75.659
         }
       ],
       "flowProxy": {
@@ -7944,7 +7942,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 7.84237
+          "close": 7.84215
         }
       ]
     },
@@ -8312,7 +8310,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 1.1759
+          "close": 1.1757
         }
       ]
     }
