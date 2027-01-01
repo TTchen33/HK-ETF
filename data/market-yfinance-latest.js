@@ -1,7 +1,7 @@
 window.HK_ETF_MARKET = {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2026-12-31T20:50:15.367749+00:00",
+  "fetchedAt": "2027-01-01T08:48:46.715263+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
@@ -21,8 +21,8 @@ window.HK_ETF_MARKET = {
       "open": 16.79,
       "high": 16.79,
       "low": 16.69,
-      "volume": 425400,
-      "turnoverEstimate": 7125364,
+      "volume": 525800,
+      "turnoverEstimate": 8807054,
       "asOf": "2026-12-31T11:40:00+08:00",
       "candles": [
         {
@@ -688,10 +688,10 @@ window.HK_ETF_MARKET = {
       ],
       "flowProxy": {
         "buyTurnover": 693444,
-        "sellTurnover": 16770,
-        "neutralTurnover": 6415150,
-        "netTurnover": 676674,
-        "buyRatio": 97.64,
+        "sellTurnover": 8385,
+        "neutralTurnover": 8105225,
+        "netTurnover": 685059,
+        "buyRatio": 98.81,
         "method": "5 分钟 K 线按收盘价相对开盘价方向归类的成交额估算；并非 ETF 申购赎回数据。"
       }
     },
@@ -7944,7 +7944,8 @@ window.HK_ETF_MARKET = {
           "date": "2026-12-31",
           "close": 7.84231
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "pair": "RMB/HKD",
@@ -7952,10 +7953,6 @@ window.HK_ETF_MARKET = {
       "baseCurrency": "RMB",
       "quoteCurrency": "HKD",
       "rates": [
-        {
-          "date": "2026-08-27",
-          "close": 1.165971
-        },
         {
           "date": "2026-08-28",
           "close": 1.1658
@@ -8310,7 +8307,11 @@ window.HK_ETF_MARKET = {
         },
         {
           "date": "2026-12-31",
-          "close": 1.1757
+          "close": 1.154326
+        },
+        {
+          "date": "2027-01-01",
+          "close": 1.1761
         }
       ]
     }
