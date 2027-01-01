@@ -1,7 +1,7 @@
 {
   "schemaVersion": "market-yfinance-v2",
   "provider": "Yahoo Finance via yfinance",
-  "fetchedAt": "2027-01-01T08:48:46.715263+00:00",
+  "fetchedAt": "2027-01-01T08:59:47.743378+00:00",
   "quoteType": "delayed_or_end_of_bar",
   "recordsRequested": 11,
   "recordsAvailable": 11,
@@ -7585,10 +7585,6 @@
       "quoteCurrency": "HKD",
       "rates": [
         {
-          "date": "2026-08-27",
-          "close": 7.8388
-        },
-        {
           "date": "2026-08-28",
           "close": 7.83853
         },
@@ -7942,10 +7938,13 @@
         },
         {
           "date": "2026-12-31",
-          "close": 7.84231
+          "close": 7.84173
+        },
+        {
+          "date": "2027-01-01",
+          "close": 7.8431
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "pair": "RMB/HKD",
